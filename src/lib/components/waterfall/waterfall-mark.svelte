@@ -15,7 +15,7 @@
 
 <WaterfallMarkPrimitive
   class={cn(
-    "pointer-events-none absolute top-0 start-[var(--waterfall-mark)] h-screen border-s border-dashed border-danger ps-1 text-xs whitespace-nowrap text-danger data-[outside]:hidden",
+    "pointer-none absolute pl-xs text-sm nowrap text-danger",
     className,
   )}
   {...rest}

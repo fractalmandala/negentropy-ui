@@ -251,3 +251,31 @@ Self-review your wrappers against the ui-sdk source types instead.
 
 Report: files written, the commands you ran with exit codes, and anything the
 ui-sdk docs/types left unclear.
+
+## Iteration 2 — /documentation (markdown pipeline)
+
+`/docs/*` (iteration 1) is frozen; do not edit those pages. The new docs live
+in markdown and are served by one dynamic route:
+
+- `src/docs/pages/<slug>.md` — compiled with mdsvex (`.md` is a Svelte
+  component: a `<script>` block imports, then Svelte components embed in
+  Markdown prose). Same six `<Section id="…">` sections required; the route
+  renders `PageHeader` from the registry, so the md never does.
+- `src/demos/<slug>/*.svelte` — every demo as its own real, prop-less,
+  self-contained Svelte file (its own `$state`, its own lucide imports).
+  These are type-checked by `pnpm check`, which markdown is not.
+- `src/docs/data/<slug>.ts` — every `PropsTable` row array, typed `PropRow[]`
+  from `#docs`.
+- `DemoShow` (`src/docs/DemoShow.svelte`) takes `source` (the demo file via
+  `?raw` import) + `component`; the displayed code is the demo's actual file,
+  so display and behavior cannot drift.
+
+Install snippets in md show `@fractaldesign/negentropy-ui/<slug>` (the npm
+view); demo files import `#lib/components/<slug>` (the repo view). Gates are
+separate lanes: `pnpm proof` certifies iteration 1 (and its smoke fetches only
+`/docs`, the guides and home); `pnpm proof:docs` certifies iteration 2 alone
+(`validate-docs.mjs` + `node scripts/smoke.mjs documentation`). Neither
+lane's validator runs inside the other's proof; `pnpm smoke` with no mode
+fetches both systems. `check` and `build` are shared because one app compiles
+both. An iteration-1 failure must never gate iteration-2 work — report it to
+the owner instead of editing frozen files.

@@ -11,6 +11,6 @@
 </script>
 
 <FieldErrorPrimitive
-  class={cn("text-sm leading-relaxed text-danger data-[disabled]:opacity-50", className)}
+  class={cn("text-md lh16 text-danger", className)}
   {...rest}
 />

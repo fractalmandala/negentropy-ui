@@ -10,6 +10,6 @@
 </script>
 
 <TabsIndicatorPrimitive
-  class={cn("absolute rounded-full bg-accent transition-all duration-200", className)}
+  class={cn("themed absolute radius-full", className)}
   {...rest}
 />

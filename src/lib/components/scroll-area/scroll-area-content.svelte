@@ -12,4 +12,4 @@
   }: PartProps<"div", ScrollAreaState> = $props()
 </script>
 
-<ScrollAreaContentPrimitive class={cn("px-4 py-3 text-sm text-fg", className)} {...rest} />
+<ScrollAreaContentPrimitive class={cn("px-bs py-md text-md text-primary", className)} {...rest} />

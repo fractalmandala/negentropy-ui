@@ -10,6 +10,6 @@
 </script>
 
 <AutocompleteEmptyPrimitive
-  class={cn("px-2 py-6 text-center text-sm text-muted", className)}
+  class={cn("px-sm py-lg ta-c text-md text-muted", className)}
   {...rest}
 />

@@ -14,7 +14,7 @@
 
 <TriggerMenuInputPrimitive
   class={cn(
-    "min-h-20 w-full resize-y rounded-md border border-line bg-surface px-3 py-2 text-sm text-fg shadow-sm transition-colors placeholder:text-faint hover:border-line-strong focus-visible:border-line-strong focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-ring disabled:opacity-50",
+    "min-h-20 wfull radius-md border bg-surface px-md py-sm text-md text-primary shad-sm placeholder-faint hover-border-strong",
     className,
   )}
   {...rest}

@@ -14,9 +14,7 @@
 
 <ColorPickerInputPrimitive
   class={cn(
-    "w-full min-w-0 rounded-md border border-line bg-surface px-3 py-1.5 font-mono text-sm text-fg transition-colors",
-    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-    "data-[disabled]:opacity-50 data-[readonly]:opacity-70",
+    "wfull min0 radius-md border bg-surface px-md py-xs font-mono text-md text-primary",
     className,
   )}
   {...rest}

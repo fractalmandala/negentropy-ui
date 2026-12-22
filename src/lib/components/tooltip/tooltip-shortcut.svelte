@@ -14,6 +14,6 @@
 </script>
 
 <TooltipShortcutPrimitive
-  class={cn("ms-auto font-mono text-faint", className)}
+  class={cn("ml-auto font-mono text-faint", className)}
   {...rest}
 />

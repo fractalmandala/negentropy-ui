@@ -20,6 +20,6 @@
 
 <NumberInputPrimitive
   bind:value={value}
-  class={cn("flex flex-col gap-1.5", className)}
+  class={cn("box gap-xs", className)}
   {...rest}
 />

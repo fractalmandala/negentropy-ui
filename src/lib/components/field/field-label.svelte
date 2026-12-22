@@ -8,7 +8,7 @@
 
 <FieldLabelPrimitive
   class={cn(
-    "text-sm font-medium text-fg data-[disabled]:opacity-50 data-[invalid]:text-danger data-[required]:after:ml-0.5 data-[required]:after:text-danger data-[required]:after:content-['*']",
+    "text-sm weight-500 text-primary",
     className,
   )}
   {...rest}

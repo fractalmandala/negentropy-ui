@@ -7,6 +7,6 @@
 </script>
 
 <WaterfallHeaderRowPrimitive
-  class={cn("flex h-8 items-center gap-2 rounded-md px-2 text-sm text-muted", className)}
+  class={cn("row h-lg ycenter gap-sm radius-md px-sm text-md text-muted", className)}
   {...rest}
 />

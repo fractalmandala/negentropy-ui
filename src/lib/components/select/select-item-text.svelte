@@ -8,7 +8,7 @@
 
 <SelectItemTextPrimitive
   class={cn(
-    "min-w-0 flex-1 truncate data-[matched]:text-muted [&_mark]:bg-transparent [&_mark]:font-semibold [&_mark]:text-fg",
+    "min0 grow truncate",
     className,
   )}
   {...rest}

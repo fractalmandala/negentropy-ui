@@ -16,8 +16,6 @@
 <TreeItemPrimitive
   class={cn(
     "outline-none",
-    "[&:focus-visible>[data-slot=tree-label]]:shadow-[inset_0_0_0_1px_var(--color-fg)]",
-    "[&:focus-visible>[data-slot=tree-label]:not([data-selected],[data-current])]:bg-elevated",
     className,
   )}
   {...rest}

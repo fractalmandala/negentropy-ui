@@ -7,6 +7,6 @@
 </script>
 
 <MeterLabelPrimitive
-  class={cn("text-sm font-medium text-fg", className)}
+  class={cn("text-md weight-500 text-primary", className)}
   {...rest}
 />

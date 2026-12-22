@@ -17,7 +17,7 @@
 <MenuCheckboxItemPrimitive
   bind:checked={checked}
   class={cn(
-    "group/item relative flex cursor-default items-center gap-2 rounded-md py-1.5 pr-2 pl-7 text-sm text-fg outline-none transition-colors select-none data-[highlighted]:bg-elevated data-[disabled]:pointer-events-none data-[disabled]:opacity-50 [&_svg]:size-4 [&_svg]:shrink-0",
+    "relative row cursor-default ycenter gap-sm radius-md py-xs pr-sm pl-lg text-sm text-primary select-none icon",
     className,
   )}
   {...rest}

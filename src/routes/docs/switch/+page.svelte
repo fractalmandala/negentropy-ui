@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#docs"
   import { Switch, SwitchThumb } from "#lib/components/switch"
   import { Button } from "#lib/components/button"
   import { Moon, Sun, LoaderCircle } from "@lucide/svelte"

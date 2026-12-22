@@ -16,6 +16,6 @@
 
 <CheckboxGroupPrimitive
   bind:value={value}
-  class={cn("flex flex-col gap-2.5", className)}
+  class={cn("box gap-sm", className)}
   {...rest}
 />

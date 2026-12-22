@@ -15,7 +15,7 @@
 
 <TriggerMenuItemPrimitive
   class={cn(
-    "group/item flex cursor-default items-center gap-2 rounded-md px-2 py-1.5 text-sm text-fg outline-none transition-colors select-none data-[highlighted]:bg-elevated data-[disabled]:opacity-50 [&_svg]:size-4 [&_svg]:shrink-0",
+    "row cursor-default ycenter gap-sm radius-md px-sm py-xs text-sm text-primary select-none icon",
     className,
   )}
   {...rest}

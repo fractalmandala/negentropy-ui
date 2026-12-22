@@ -9,6 +9,6 @@
 
 <RatingPrimitive
   bind:value={value}
-  class={cn("inline-flex gap-0.5 data-[disabled]:opacity-60", className)}
+  class={cn("inline-flex gap-xs", className)}
   {...rest}
 />

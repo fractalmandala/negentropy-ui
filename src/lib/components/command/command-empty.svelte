@@ -10,6 +10,6 @@
 </script>
 
 <CommandEmptyPrimitive
-  class={cn("shrink-0 px-3 py-8 text-center text-sm text-muted", className)}
+  class={cn("shrink-0 px-md py-xl ta-c text-md text-muted", className)}
   {...rest}
 />

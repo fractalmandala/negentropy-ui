@@ -9,6 +9,6 @@
 
 <SliderPrimitive
   bind:value={value}
-  class={cn("flex w-full flex-col gap-2 data-[orientation=vertical]:h-40 data-[orientation=vertical]:w-auto", className)}
+  class={cn("box wfull gap-sm", className)}
   {...rest}
 />

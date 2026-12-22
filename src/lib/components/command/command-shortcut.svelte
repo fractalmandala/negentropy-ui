@@ -14,6 +14,6 @@
 </script>
 
 <CommandShortcutPrimitive
-  class={cn("ms-auto shrink-0 font-mono text-xs text-faint", className)}
+  class={cn("shrink-0 font-mono text-sm text-faint", className)}
   {...rest}
 />

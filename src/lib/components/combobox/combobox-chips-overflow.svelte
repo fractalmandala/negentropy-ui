@@ -11,7 +11,7 @@
 
 <ComboboxChipsOverflowPrimitive
   class={cn(
-    "inline-flex items-center rounded-sm bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent",
+    "themed inline-flex ycenter radius-sm px-sm py-xs text-sm weight-500 text-theme",
     className,
   )}
   {...rest}

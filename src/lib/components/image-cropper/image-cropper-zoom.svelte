@@ -14,9 +14,7 @@
 
 <ImageCropperZoomPrimitive
   class={cn(
-    "min-w-0 flex-1 cursor-pointer accent-accent",
-    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-    "disabled:cursor-default disabled:opacity-50",
+    "min0 grow pointer",
     className,
   )}
   {...rest}

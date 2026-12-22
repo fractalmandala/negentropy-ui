@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"div"> = $props()
 </script>
 
-<AutocompleteGroupPrimitive class={cn("flex flex-col", className)} {...rest} />
+<AutocompleteGroupPrimitive class={cn("box", className)} {...rest} />

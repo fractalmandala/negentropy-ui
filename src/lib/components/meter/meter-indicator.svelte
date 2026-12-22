@@ -5,10 +5,10 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "h-full rounded-full transition-[width] duration-300",
+    base: "hfull radius-full",
     variants: {
       tone: {
-        accent: "bg-accent",
+        accent: "bg-theme",
         success: "bg-success",
         warning: "bg-warning",
         danger: "bg-danger",

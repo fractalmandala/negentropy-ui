@@ -14,7 +14,7 @@
 
 <FileInputListPrimitive
   class={cn(
-    "hidden flex-col items-stretch gap-px self-stretch rounded-lg border border-line bg-surface p-[5px] text-sm has-[[data-slot=file-input-item]]:flex",
+    "box self-stretch radius-bs border bg-surface text-sm",
     className,
   )}
   {...rest}

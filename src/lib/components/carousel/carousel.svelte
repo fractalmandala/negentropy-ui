@@ -18,6 +18,6 @@
 <CarouselPrimitive
   bind:page={page}
   bind:playing={playing}
-  class={cn("grid w-full gap-3", className)}
+  class={cn("grid wfull gap-md", className)}
   {...rest}
 />

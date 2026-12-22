@@ -23,6 +23,6 @@
 <OTPInputPrimitive
   bind:value={value}
   data-size={size}
-  class={cn("group/otp inline-flex items-center gap-2", className)}
+  class={cn("inline-flex ycenter gap-sm", className)}
   {...rest}
 />

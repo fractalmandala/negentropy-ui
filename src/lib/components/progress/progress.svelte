@@ -14,6 +14,6 @@
 </script>
 
 <ProgressPrimitive
-  class={cn("flex w-full flex-wrap items-center gap-x-3 gap-y-2", className)}
+  class={cn("row wfull wrap ycenter cgap-md rgap-sm", className)}
   {...rest}
 />

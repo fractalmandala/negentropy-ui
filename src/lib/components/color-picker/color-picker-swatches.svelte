@@ -12,4 +12,4 @@
   }: PartProps<"div", ColorPickerState> = $props()
 </script>
 
-<ColorPickerSwatchesPrimitive class={cn("grid grid-cols-8 gap-2", className)} {...rest} />
+<ColorPickerSwatchesPrimitive class={cn("grid gap-sm", className)} {...rest} />

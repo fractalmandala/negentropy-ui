@@ -14,6 +14,6 @@
 </script>
 
 <AlertDialogShortcutPrimitive
-  class={cn("ml-auto font-mono text-xs text-faint", className)}
+  class={cn("ml-auto font-mono text-sm text-faint", className)}
   {...rest}
 />

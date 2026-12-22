@@ -8,7 +8,7 @@
 
 <SelectInputPrimitive
   class={cn(
-    "h-8 w-full shrink-0 rounded-md border border-line bg-elevated px-2 text-sm text-fg placeholder:text-muted focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-ring",
+    "h-lg wfull shrink-0 radius-md border bg-panel px-sm text-md text-primary placeholder-muted",
     className,
   )}
   {...rest}

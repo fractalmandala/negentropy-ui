@@ -9,11 +9,11 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "flex w-full flex-col overflow-hidden text-fg has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-ring",
+    base: "box wfull overflow-hidden text-primary field-ring",
     variants: {
       variant: {
-        panel: "max-w-md rounded-xl border border-line bg-surface shadow-xl",
-        bare: "bg-transparent",
+        panel: "measure-md radius-lg border bg-surface shad-xl",
+        bare: "vacant",
       },
     },
     defaults: { variant: "panel" },

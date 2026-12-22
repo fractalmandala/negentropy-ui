@@ -13,6 +13,6 @@
 </script>
 
 <CalendarHeadingPrimitive
-  class={cn("text-balance text-center text-sm font-semibold text-fg", className)}
+  class={cn("ta-c text-md weight-600 text-primary", className)}
   {...rest}
 />

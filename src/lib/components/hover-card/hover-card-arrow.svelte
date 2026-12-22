@@ -11,11 +11,7 @@
 
 <HoverCardArrowPrimitive
   class={cn(
-    "size-2.5 rotate-45 border-line bg-surface",
-    "data-[side=bottom]:-top-1.5 data-[side=bottom]:border-t data-[side=bottom]:border-l",
-    "data-[side=top]:-bottom-1.5 data-[side=top]:border-r data-[side=top]:border-b",
-    "data-[side=left]:-right-1.5 data-[side=left]:border-t data-[side=left]:border-r",
-    "data-[side=right]:-left-1.5 data-[side=right]:border-b data-[side=right]:border-l",
+    "size-2 rotate-45 border bg-surface",
     className,
   )}
   {...rest}

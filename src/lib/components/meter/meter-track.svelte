@@ -7,6 +7,6 @@
 </script>
 
 <MeterTrackPrimitive
-  class={cn("flex h-2.5 w-full overflow-hidden rounded-full bg-elevated p-0.5", className)}
+  class={cn("row h-xs wfull overflow-hidden radius-full bg-panel pad-xs", className)}
   {...rest}
 />

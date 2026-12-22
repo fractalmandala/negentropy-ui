@@ -7,6 +7,6 @@
 </script>
 
 <DrawerTitlePrimitive
-  class={cn("text-[15px] leading-[22px] font-semibold text-fg", className)}
+  class={cn("text-bs weight-600 text-primary", className)}
   {...rest}
 />

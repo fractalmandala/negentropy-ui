@@ -7,6 +7,6 @@
 </script>
 
 <SelectArrowPrimitive
-  class={cn("size-2 rotate-45 border-s border-t border-line bg-surface", className)}
+  class={cn("size-2 rotate-45 bl bt bg-surface", className)}
   {...rest}
 />

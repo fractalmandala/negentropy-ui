@@ -14,9 +14,7 @@
 
 <ImageCropperSelectionPrimitive
   class={cn(
-    "outline outline-1 outline-white shadow-[0_0_0_100vmax_rgb(0_0_0/0.5)]",
-    "data-[shape=circle]:rounded-full",
-    "focus-visible:outline-3 focus-visible:outline-white",
+    "outline",
     className,
   )}
   {...rest}

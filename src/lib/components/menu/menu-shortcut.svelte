@@ -7,6 +7,6 @@
 </script>
 
 <MenuShortcutPrimitive
-  class={cn("ml-auto pl-4 text-xs tracking-widest text-faint", className)}
+  class={cn("ml-auto pl-bs text-sm text-faint", className)}
   {...rest}
 />

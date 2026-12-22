@@ -5,12 +5,12 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "group/tabs relative flex items-center gap-1 data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch",
+    base: "relative row ycenter gap-xs",
     variants: {
       variant: {
         underline:
-          "border-b border-line data-[orientation=vertical]:border-b-0 data-[orientation=vertical]:border-r",
-        pills: "rounded-lg bg-elevated p-1",
+          "bb",
+        pills: "radius-bs bg-panel pad-xs",
       },
     },
     defaults: { variant: "underline" },

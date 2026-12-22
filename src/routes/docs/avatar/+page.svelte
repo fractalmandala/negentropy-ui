@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#docs"
   import { Avatar, AvatarImage, AvatarFallback, type AvatarLoadingStatus } from "#lib/components/avatar"
   import { User } from "@lucide/svelte"
 

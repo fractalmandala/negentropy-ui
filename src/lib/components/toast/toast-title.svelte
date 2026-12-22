@@ -10,6 +10,6 @@
 </script>
 
 <ToastTitlePrimitive
-  class={cn("min-w-0 flex-1 text-sm leading-5 font-semibold text-fg", className)}
+  class={cn("min0 grow text-md lh13 weight-600 text-primary", className)}
   {...rest}
 />

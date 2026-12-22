@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo } from "#lib/docs"
+  import { PageHeader, Section, Demo } from "#docs"
   import { Button } from "#lib/components/button"
   import { Switch } from "#lib/components/switch"
   import registry from "#lib/registry.json"
@@ -45,58 +45,53 @@
   <title>Documentation — Negentropy UI</title>
 </svelte:head>
 
-<div class="space-y-10">
-  <PageHeader
-    title="Documentation"
-    description="Negentropy UI is a complete SvelteKit component library powered by the Vercel ui-sdk. Start with the guides, then browse any component — each page carries installation, usage, demos, variants, API and accessibility."
+
+	  <PageHeader
+    title="Negentropy UI"
+    description="v0.1.0 - 54 components | 9 categories"
   />
 
-  <Section id="overview" title="The documentation is the proof">
-    <p class="text-sm leading-relaxed text-muted">
-      A component and its documentation are one. No component is done until its docs page is
-      real, complete and renders — a script gate enforces that on every build. Try a couple of
-      components right here.
-    </p>
-    <Demo title="Try it" description="A Button and a controlled Switch, imported from #lib/components." code={tryCode}>
-      <div class="flex flex-wrap items-center gap-5">
-        <Button>Get started</Button>
-        <label class="flex items-center gap-3 text-sm text-fg">
-          <Switch bind:checked={enabled} />
-          Enabled {enabled ? "yes" : "no"}
-        </label>
-      </div>
-    </Demo>
-  </Section>
-
-  <Section id="guides" title="Guides">
-    <div class="grid gap-3 sm:grid-cols-3">
+	<article class="prose-content">
+		<section data-section="overview" class="box">
+			<h2 class="page-heading-xl">Documentation and Components Generated Together</h2>
+			<p>
+				A component and its documentation are one. No component is done until its docs page is
+      real, complete and renders — a script gate enforces that on every build. Try a couple of  components right here.
+			</p>
+			<Demo code={tryCode}>
+				<div class="row wrap gap-bs items-center">
+					<Button>Get started</Button>
+					<label class="row gap-bs text-sm">
+						<Switch bind:checked={enabled} />
+						Enabled {enabled ? "yes" : "no"}
+					</label>
+				</div>
+			</Demo>
+		</section>
+		<section data-section="guides" class="box">
+			<h2 class="page-heading-xl">Guides</h2>
+		    <div class="grid-3 gap-bs mt-sm">
       {#each guides as g (g.href)}
-        <a href={g.href} class="group rounded-xl border border-line bg-surface p-4 transition-colors hover:border-line-strong hover:bg-elevated">
-          <g.icon size={18} class="text-accent" />
-          <h3 class="mt-2 flex items-center gap-1.5 text-sm font-semibold text-fg group-hover:text-accent">
-            {g.title} <ArrowRight size={14} />
+        <a href={g.href} class="card elevated shad-hover-sm py-lg px-bs modern">
+          <h3 class="card-title">
+            {g.title}
           </h3>
-          <p class="mt-1 text-[13px] leading-relaxed text-muted">{g.description}</p>
+          <p class="card-desc">{g.description}</p>
+					<ArrowRight size={14} />
         </a>
       {/each}
     </div>
-  </Section>
-
-  <Section id="catalog" title="Component catalog">
-    <p class="text-sm leading-relaxed text-muted">
-      {registry.count} components across {registry.categories.length} categories. The full catalog
+		</section>
+		<section data-section="catalog" class="box mt-md">
+			<h2 class="page-heading-xl">Components Catalog</h2>
+			<p>
+				{registry.count} components across {registry.categories.length} categories. The full catalog
       with descriptions lives on the home page; the sidebar lists every component.
-    </p>
-    <div class="flex flex-wrap gap-2">
-      {#each registry.categories as cat (cat)}
-        <span class="rounded-full border border-line bg-elevated px-3 py-1 text-xs text-muted">{cat}</span>
-      {/each}
-    </div>
-    <a
-      href="/"
-      class="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-fg transition-colors hover:bg-accent-hover"
-    >
-      Browse all {registry.count} components <ArrowRight size={16} />
-    </a>
-  </Section>
-</div>
+			</p>
+			<div class="row wrap gap-bs">
+				 {#each registry.categories as cat (cat)}
+					<span class="secondary text-sm px-sm round">{cat}</span>
+				 {/each}
+			</div>
+		</section>
+	</article>

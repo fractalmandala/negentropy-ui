@@ -12,4 +12,4 @@
   }: PartProps<"span", TriggerMenuHintState> = $props()
 </script>
 
-<TriggerMenuHintPrimitive class={cn("pointer-events-none text-faint", className)} {...rest} />
+<TriggerMenuHintPrimitive class={cn("pointer-none text-faint", className)} {...rest} />

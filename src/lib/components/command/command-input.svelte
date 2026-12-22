@@ -11,7 +11,7 @@
 
 <CommandInputPrimitive
   class={cn(
-    "h-11 w-full min-w-0 shrink-0 border-b border-line bg-transparent px-3 text-sm text-fg outline-none disabled:opacity-50",
+    "h-xl wfull min0 shrink-0 bb px-md text-md text-primary",
     className,
   )}
   {...rest}

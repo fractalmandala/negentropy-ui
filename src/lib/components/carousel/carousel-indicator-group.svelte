@@ -14,6 +14,6 @@
 </script>
 
 <CarouselIndicatorGroupPrimitive
-  class={cn("flex items-center justify-center gap-2", className)}
+  class={cn("row ycenter xcenter gap-sm", className)}
   {...rest}
 />

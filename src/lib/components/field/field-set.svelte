@@ -11,6 +11,6 @@
 </script>
 
 <FieldSetPrimitive
-  class={cn("m-0 flex w-full min-w-0 flex-col gap-4 border-0 p-0", className)}
+  class={cn("box wfull min0 gap-bs border-none pad-none", className)}
   {...rest}
 />

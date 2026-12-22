@@ -15,7 +15,7 @@
 
 <ComboboxChipPrimitive
   class={cn(
-    "inline-flex items-center gap-1 rounded-sm bg-elevated px-2 py-0.5 text-xs font-medium text-fg data-[disabled]:opacity-50",
+    "inline-flex ycenter gap-xs radius-sm bg-panel px-sm py-xs text-sm weight-500 text-primary",
     className,
   )}
   {...rest}

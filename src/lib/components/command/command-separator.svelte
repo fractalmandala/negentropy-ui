@@ -9,4 +9,4 @@
   }: PartProps<"div"> = $props()
 </script>
 
-<CommandSeparatorPrimitive class={cn("my-1 h-px shrink-0 bg-line", className)} {...rest} />
+<CommandSeparatorPrimitive class={cn("my-xs h-px shrink-0 bg-line", className)} {...rest} />

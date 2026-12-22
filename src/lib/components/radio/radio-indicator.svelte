@@ -15,8 +15,7 @@
 
 <RadioIndicatorPrimitive
   class={cn(
-    "block rounded-full bg-accent transition-[opacity,scale] duration-150 data-[starting-style]:scale-0 data-[starting-style]:opacity-0 data-[ending-style]:scale-0 data-[ending-style]:opacity-0",
-    "group-data-[size=sm]/radio:size-1.5 group-data-[size=md]/radio:size-2 group-data-[size=lg]/radio:size-2.5",
+    "themed block radius-full",
     className,
   )}
   {...rest}

@@ -15,7 +15,7 @@
 
 <CarouselPlayTogglePrimitive
   class={cn(
-    "inline-flex h-9 shrink-0 items-center justify-center gap-2 rounded-md border border-line bg-surface px-3 text-sm font-medium text-fg transition-colors hover:bg-elevated focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring [&_svg]:size-4 [&_svg]:shrink-0",
+    "inline-flex h-lg shrink-0 ycenter xcenter gap-sm radius-md border bg-surface px-md text-sm weight-500 text-primary hover-bg-panel icon",
     className,
   )}
   {...rest}

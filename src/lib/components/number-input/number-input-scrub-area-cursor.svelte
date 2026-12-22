@@ -14,6 +14,6 @@
 
 <!-- The core positions it in the body with an inline translate, so the negative margins center the icon on the pointer. -->
 <NumberInputScrubAreaCursorPrimitive
-  class={cn("-mt-2.5 -ms-2.5 text-fg [&_svg]:size-5", className)}
+  class={cn("text-primary", className)}
   {...rest}
 />

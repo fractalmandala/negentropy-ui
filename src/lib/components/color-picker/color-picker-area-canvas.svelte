@@ -12,4 +12,4 @@
   }: PartProps<"canvas", {}> & ColorPickerAreaProps = $props()
 </script>
 
-<ColorPickerAreaCanvasPrimitive class={cn("rounded-[inherit]", className)} {...rest} />
+<ColorPickerAreaCanvasPrimitive class={cn("", className)} {...rest} />

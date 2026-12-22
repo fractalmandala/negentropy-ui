@@ -14,6 +14,6 @@
 </script>
 
 <SelectItemIconPrimitive
-  class={cn("flex shrink-0 text-muted [&_svg]:size-4", className)}
+  class={cn("row shrink-0 text-muted icon", className)}
   {...rest}
 />

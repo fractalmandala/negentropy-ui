@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"div"> = $props()
 </script>
 
-<MenuSeparatorPrimitive class={cn("-mx-1 my-1 h-px bg-line", className)} {...rest} />
+<MenuSeparatorPrimitive class={cn("my-xs h-px bg-line", className)} {...rest} />

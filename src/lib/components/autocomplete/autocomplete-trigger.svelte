@@ -11,7 +11,7 @@
 
 <AutocompleteTriggerPrimitive
   class={cn(
-    "inline-flex size-9 shrink-0 items-center justify-center rounded-md border border-line bg-surface text-muted transition-colors hover:bg-elevated hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[open]:bg-elevated data-[open]:text-fg [&_svg]:size-4",
+    "inline-flex h-lg square shrink-0 ycenter xcenter radius-md border bg-surface text-muted hover-bg-panel hover-text-primary icon",
     className,
   )}
   {...rest}

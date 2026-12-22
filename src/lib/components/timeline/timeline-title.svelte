@@ -14,7 +14,7 @@
 
 <TimelineTitlePrimitive
   class={cn(
-    "col-start-2 row-start-1 text-sm leading-5 font-medium text-fg data-[orientation=horizontal]:col-start-1 data-[orientation=horizontal]:row-start-2",
+    "text-sm lh13 weight-500 text-primary",
     className,
   )}
   {...rest}

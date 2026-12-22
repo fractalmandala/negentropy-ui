@@ -15,9 +15,7 @@
 
 <ColorPickerAreaPrimitive
   class={cn(
-    "relative h-40 cursor-crosshair rounded-md shadow-[inset_0_0_0_1px_var(--color-line)]",
-    "[background:var(--color-area-background,var(--color-picker-checker))]",
-    "data-[disabled]:cursor-default data-[disabled]:opacity-50 data-[readonly]:cursor-default",
+    "relative radius-md",
     className,
   )}
   {...rest}

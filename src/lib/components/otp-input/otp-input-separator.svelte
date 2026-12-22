@@ -10,6 +10,6 @@
 </script>
 
 <OTPInputSeparatorPrimitive
-  class={cn("flex items-center text-muted data-[disabled]:opacity-50 [&_svg]:size-4", className)}
+  class={cn("row ycenter text-muted icon", className)}
   {...rest}
 />

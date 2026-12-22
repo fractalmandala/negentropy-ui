@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#docs"
   import { Textarea, createInputController } from "#lib/components/textarea"
   import { Button } from "#lib/components/button"
   import { Send, Trash2 } from "@lucide/svelte"

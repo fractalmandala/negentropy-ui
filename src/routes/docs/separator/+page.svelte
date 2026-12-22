@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#docs"
   import { Separator } from "#lib/components/separator"
   import { Button } from "#lib/components/button"
 

@@ -8,7 +8,7 @@
 
 <CarouselItemPrimitive
   class={cn(
-    "min-w-0 shrink-0 grow-0 basis-full opacity-40 transition-opacity data-[in-view]:opacity-100",
+    "min0 shrink-0",
     className,
   )}
   {...rest}

@@ -87,9 +87,10 @@ pkg.exports = {
     registry.components.map((c) => [`./${c.slug}`, entry(c.slug)]),
   ),
   "./theme.css": "./dist/theme.css",
+  "./fractalstyler.css": "./dist/fractalstyler.css",
   "./package.json": "./package.json",
 }
 writeFileSync(pkgPath, JSON.stringify(pkg, null, 2) + "\n")
 console.log(
-  `exports: root barrel (${exported} names) + ${registry.components.length} subpaths + theme.css`,
+  `exports: root barrel (${exported} names) + ${registry.components.length} subpaths + theme.css + fractalstyler.css`,
 )

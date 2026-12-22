@@ -17,8 +17,7 @@
 <ColorPickerPrimitive
   bind:value={value}
   class={cn(
-    "flex w-64 max-w-full flex-col gap-3",
-    "[--color-picker-checker:repeating-conic-gradient(var(--color-line)_0_25%,var(--color-surface)_0_50%)_0_0/8px_8px]",
+    "box gap-md",
     className,
   )}
   {...rest}

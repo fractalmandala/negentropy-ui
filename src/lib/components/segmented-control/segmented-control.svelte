@@ -22,7 +22,7 @@
   bind:value={value}
   data-size={size}
   class={cn(
-    "group/segmented relative isolate inline-flex gap-0.5 rounded-lg bg-elevated p-0.5 data-[orientation=vertical]:flex-col data-[disabled]:opacity-60",
+    "relative isolate inline-flex gap-xs radius-bs bg-panel pad-xs",
     className,
   )}
   {...rest}

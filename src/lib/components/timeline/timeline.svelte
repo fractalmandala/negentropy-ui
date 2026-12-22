@@ -15,7 +15,7 @@
 
 <TimelinePrimitive
   class={cn(
-    "flex flex-col data-[orientation=horizontal]:flex-row data-[busy]:opacity-60",
+    "box",
     className,
   )}
   {...rest}

@@ -15,7 +15,7 @@
 
 <ListboxItemPrimitive
   class={cn(
-    "relative flex cursor-default items-center gap-2 rounded-sm py-1.5 pe-8 ps-2 text-sm text-fg outline-none select-none focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[highlighted]:bg-elevated data-[selected]:bg-accent-soft data-[selected]:font-medium data-[selected]:data-[highlighted]:bg-accent-soft",
+    "relative row cursor-default ycenter gap-sm radius-sm py-xs pr-xl pl-sm text-md text-primary select-none",
     className,
   )}
   {...rest}

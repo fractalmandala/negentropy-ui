@@ -11,9 +11,7 @@
 
 <CommandItemTextPrimitive
   class={cn(
-    "min-w-0 flex-1 truncate",
-    "data-[matched]:text-muted group-data-[highlighted]/item:text-fg",
-    "[&_mark]:bg-transparent [&_mark]:font-semibold [&_mark]:text-inherit [&_mark]:underline [&_mark]:decoration-1 [&_mark]:underline-offset-3",
+    "min0 grow truncate",
     className,
   )}
   {...rest}

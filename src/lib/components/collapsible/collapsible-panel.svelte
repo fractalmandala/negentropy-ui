@@ -15,7 +15,7 @@
 
 <CollapsiblePanelPrimitive
   class={cn(
-    "h-[var(--collapsible-panel-height)] overflow-hidden text-sm text-muted transition-[height] duration-200 ease-out data-[starting-style]:h-0 data-[ending-style]:h-0",
+    "overflow-hidden text-md text-muted",
     className,
   )}
   {...rest}

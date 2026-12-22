@@ -14,8 +14,7 @@
 
 <ColorPickerSwatchPrimitive
   class={cn(
-    "size-9 shrink-0 rounded-md shadow-[inset_0_0_0_1px_rgb(0_0_0/0.2)]",
-    "[background:linear-gradient(var(--color-picker-color),var(--color-picker-color)),var(--color-picker-checker)]",
+    "h-lg square shrink-0 radius-md",
     className,
   )}
   {...rest}

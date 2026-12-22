@@ -17,7 +17,7 @@
 <NavigationMenuPrimitive
   bind:value={value}
   class={cn(
-    "group/nav relative flex w-fit items-center rounded-lg border border-line bg-surface p-1 shadow-sm data-[nested]:border-0 data-[nested]:bg-transparent data-[nested]:p-0 data-[nested]:shadow-none",
+    "relative row wmax ycenter radius-bs border bg-surface pad-xs shad-sm",
     className,
   )}
   {...rest}

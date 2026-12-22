@@ -14,9 +14,9 @@
 
 <ColorPickerEyeDropperPrimitive
   class={cn(
-    "inline-flex size-9 shrink-0 items-center justify-center rounded-md border border-line-strong bg-transparent text-fg transition-colors",
-    "hover:bg-elevated focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-    "disabled:pointer-events-none disabled:opacity-50 data-[unsupported]:opacity-40 [&_svg]:size-4",
+    "inline-flex h-lg square shrink-0 ycenter xcenter radius-md border border-strong text-primary",
+    "hover-bg-panel",
+    "icon",
     className,
   )}
   {...rest}

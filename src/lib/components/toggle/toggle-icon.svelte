@@ -14,6 +14,6 @@
 </script>
 
 <ToggleIconPrimitive
-  class={cn("inline-flex shrink-0 items-center justify-center rtl:data-[mirror]:-scale-x-100", className)}
+  class={cn("inline-flex shrink-0 ycenter xcenter", className)}
   {...rest}
 />

@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"div"> = $props()
 </script>
 
-<SelectGroupPrimitive class={cn("flex flex-col", className)} {...rest} />
+<SelectGroupPrimitive class={cn("box", className)} {...rest} />

@@ -15,7 +15,7 @@
 
 <SelectValuePrimitive
   class={cn(
-    "flex min-w-0 flex-1 items-center gap-2 overflow-hidden text-ellipsis whitespace-nowrap text-start data-[placeholder]:text-muted",
+    "row min0 grow ycenter gap-sm overflow-hidden nowrap",
     className,
   )}
   {...rest}

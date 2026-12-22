@@ -15,7 +15,7 @@
 
 <ToolbarGroupPrimitive
   class={cn(
-    "flex items-center gap-0.5 data-[orientation=vertical]:flex-col data-[disabled]:opacity-60",
+    "row ycenter gap-xs",
     className,
   )}
   {...rest}

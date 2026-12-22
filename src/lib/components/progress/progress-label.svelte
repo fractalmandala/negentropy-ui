@@ -9,4 +9,4 @@
   }: PartProps<"span", ProgressState> = $props()
 </script>
 
-<ProgressLabelPrimitive class={cn("text-sm font-medium text-fg", className)} {...rest} />
+<ProgressLabelPrimitive class={cn("text-md weight-500 text-primary", className)} {...rest} />

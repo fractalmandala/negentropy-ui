@@ -1,7 +1,7 @@
 import { clsx, type ClassValue } from "clsx"
-import { twMerge } from "tailwind-merge"
 
-/** Merge class names, resolving Tailwind conflicts (later wins). */
+/** Join class names. Fractalstyler resolves conflicts by cascade order, not by
+ * attribute order, so there is nothing to merge — the classes are kept. */
 export function cn(...inputs: ClassValue[]) {
-  return twMerge(clsx(inputs))
+  return clsx(inputs)
 }

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#docs"
   import { RadioGroup, Radio, RadioIndicator } from "#lib/components/radio"
   import { Button } from "#lib/components/button"
 

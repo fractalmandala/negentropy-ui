@@ -15,8 +15,7 @@
 
 <WaterfallTickPrimitive
   class={cn(
-    "absolute inset-y-0 start-[var(--waterfall-tick)] content-center border-s border-line ps-1 text-xs whitespace-nowrap tabular-nums",
-    "@max-[16rem]:[&:nth-child(even)]:text-transparent @max-[8rem]:[&:not(:first-child)]:text-transparent",
+    "absolute text-xs tabular-nums",
     className,
   )}
   {...rest}

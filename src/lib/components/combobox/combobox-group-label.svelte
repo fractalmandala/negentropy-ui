@@ -7,6 +7,6 @@
 </script>
 
 <ComboboxGroupLabelPrimitive
-  class={cn("px-2 py-1.5 text-xs font-medium text-faint", className)}
+  class={cn("px-sm py-xs text-sm weight-500 text-faint", className)}
   {...rest}
 />

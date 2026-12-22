@@ -3,10 +3,19 @@
 // returns 200 and actually contains the rendered documentation markers and
 // live ui-sdk demo markup (data-slot). This is the "documentation is proof"
 // gate that structure checks alone cannot give.
+//   node scripts/smoke.mjs                # both doc systems
+//   node scripts/smoke.mjs docs           # iteration 1 only (/docs + guides + home)
+//   node scripts/smoke.mjs documentation  # iteration 2 only (/documentation)
 import { spawn } from "node:child_process"
-import { readFileSync, existsSync } from "node:fs"
+import { readFileSync, existsSync, readdirSync } from "node:fs"
 import { join, dirname } from "node:path"
 import { fileURLToPath } from "node:url"
+
+const mode = process.argv[2]
+if (mode != null && mode !== "docs" && mode !== "documentation") {
+  console.error("smoke: mode must be 'docs' or 'documentation' (or omitted)")
+  process.exit(1)
+}
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 const registryPath = join(root, "src/lib/registry.json")
@@ -47,6 +56,12 @@ const GUIDES = [
   { path: "/docs/getting-started", sections: ["overview", "requirements", "installation", "first-component", "next-steps"] },
   { path: "/docs/theming", sections: ["overview", "tokens", "themes", "customization"] },
   { path: "/docs/patterns", sections: ["overview", "parts", "styling", "snippets", "controlled", "state"] },
+]
+// Iteration-2 markdown guides, mirrored section contracts.
+const MD_GUIDES = [
+  { slug: "getting-started", path: "/documentation/getting-started", sections: ["overview", "requirements", "installation", "first-component", "next-steps"] },
+  { slug: "theming", path: "/documentation/theming", sections: ["overview", "tokens", "themes", "customization"] },
+  { slug: "patterns", path: "/documentation/patterns", sections: ["overview", "parts", "styling", "snippets", "controlled", "state"] },
 ]
 const failures = []
 
@@ -103,17 +118,72 @@ if (!up) {
   process.exit(1)
 }
 
-for (const c of registry.components) await check(c.slug)
-for (const g of GUIDES) await checkGuide(g)
+if (mode !== "documentation") {
+  for (const c of registry.components) await check(c.slug)
+  for (const g of GUIDES) await checkGuide(g)
 
-// The home page must render and list components.
-try {
-  const res = await fetch(base + "/")
-  const html = await res.text()
-  if (!res.ok) failures.push(`home: HTTP ${res.status}`)
-  else if (!html.includes("Negentropy")) failures.push("home: missing brand markup")
-} catch (e) {
-  failures.push(`home: fetch failed (${e.message})`)
+  // The home page must render and list components.
+  try {
+    const res = await fetch(base + "/")
+    const html = await res.text()
+    if (!res.ok) failures.push(`home: HTTP ${res.status}`)
+    else if (!html.includes("Negentropy")) failures.push("home: missing brand markup")
+  } catch (e) {
+    failures.push(`home: fetch failed (${e.message})`)
+  }
+}
+
+// Iteration 2: every markdown page under src/docs/pages must render at
+// /documentation/<slug> with the same markers.
+const docsPagesDir = join(root, "src/docs/pages")
+const mdSlugs = existsSync(docsPagesDir)
+  ? readdirSync(docsPagesDir)
+      .filter((f) => f.endsWith(".md"))
+      .map((f) => f.slice(0, -3))
+  : []
+
+if (mode !== "docs") {
+  for (const slug of mdSlugs) {
+    const url = `${base}/documentation/${slug}`
+    let res
+    try {
+      res = await fetch(url)
+    } catch (e) {
+      failures.push(`documentation/${slug}: fetch failed (${e.message})`)
+      continue
+    }
+    if (!res.ok) {
+      failures.push(`documentation/${slug}: HTTP ${res.status}`)
+      continue
+    }
+    const html = await res.text()
+    for (const section of REQUIRED) {
+      if (!html.includes(`data-section="${section}"`)) {
+        failures.push(`documentation/${slug}: rendered page missing section "${section}"`)
+      }
+    }
+    if (!html.includes("data-demo")) failures.push(`documentation/${slug}: no rendered demo`)
+    if (!html.includes("data-slot")) failures.push(`documentation/${slug}: no ui-sdk markup (data-slot) rendered`)
+    const heroIdx = html.indexOf("data-demo")
+    const instIdx = html.indexOf('data-section="installation"')
+    if (heroIdx !== -1 && instIdx !== -1 && heroIdx > instIdx) {
+      failures.push(`documentation/${slug}: key demo does not render above the installation section`)
+    }
+  }
+
+  for (const g of MD_GUIDES) {
+    if (!existsSync(join(root, "src/docs/guides", g.slug + ".md"))) continue
+    await checkGuide(g)
+  }
+
+  try {
+    const res = await fetch(base + "/documentation")
+    const html = await res.text()
+    if (!res.ok) failures.push(`documentation index: HTTP ${res.status}`)
+    else if (!html.includes("Documentation")) failures.push("documentation index: missing heading markup")
+  } catch (e) {
+    failures.push(`documentation index: fetch failed (${e.message})`)
+  }
 }
 
 server.kill("SIGTERM")
@@ -123,4 +193,7 @@ if (failures.length) {
   for (const f of failures) console.error("  - " + f)
   process.exit(1)
 }
-console.log(`smoke passed: ${registry.components.length} component pages + ${GUIDES.length} guides render with demos + ui-sdk markup.`)
+const summary = []
+if (mode !== "documentation") summary.push(`${registry.components.length} component pages + ${GUIDES.length} guides`)
+if (mode !== "docs") summary.push(`${mdSlugs.length} documentation (md) pages`)
+console.log(`smoke passed: ${summary.join(" + ")} render with demos + ui-sdk markup.`)

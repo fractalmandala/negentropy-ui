@@ -11,7 +11,7 @@
 
 <SegmentedControlIndicatorPrimitive
   class={cn(
-    "absolute top-[var(--segmented-control-indicator-top)] left-[var(--segmented-control-indicator-left)] z-0 h-[var(--segmented-control-indicator-height)] w-[var(--segmented-control-indicator-width)] rounded-md bg-surface shadow-sm transition-[top,left,width,height] duration-200",
+    "absolute radius-md bg-surface shad-sm",
     className,
   )}
   {...rest}

@@ -15,7 +15,7 @@
 
 <CalendarGridPrimitive
   class={cn(
-    "w-auto border-separate border-spacing-y-0.5 [&_td]:border-0 [&_td]:p-0 [&_th]:border-0 [&_th]:p-0",
+    "w-auto",
     className,
   )}
   {...rest}

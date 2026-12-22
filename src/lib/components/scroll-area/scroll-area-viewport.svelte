@@ -14,7 +14,7 @@
 
 <ScrollAreaViewportPrimitive
   class={cn(
-    "h-full w-full rounded-[inherit] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-ring",
+    "hfull wfull radius-inherit",
     className,
   )}
   {...rest}

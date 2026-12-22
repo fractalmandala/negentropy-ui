@@ -15,7 +15,7 @@
 
 <ToastActionPrimitive
   class={cn(
-    "inline-flex h-8 shrink-0 items-center justify-center rounded-md border border-line-strong bg-transparent px-3 text-xs font-medium text-fg transition-colors hover:bg-elevated focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[pending]:cursor-wait data-[pending]:opacity-70",
+    "inline-flex h-lg shrink-0 ycenter xcenter radius-md border border-strong px-md text-sm weight-500 text-primary hover-bg-panel",
     className,
   )}
   {...rest}

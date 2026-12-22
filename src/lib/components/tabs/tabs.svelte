@@ -16,6 +16,6 @@
 
 <TabsPrimitive
   bind:value={value}
-  class={cn("flex flex-col gap-3 data-[orientation=vertical]:flex-row", className)}
+  class={cn("box gap-md", className)}
   {...rest}
 />

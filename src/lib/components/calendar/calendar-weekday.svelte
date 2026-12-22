@@ -14,6 +14,6 @@
 </script>
 
 <CalendarWeekdayPrimitive
-  class={cn("h-7 w-8 text-center text-xs font-normal text-muted", className)}
+  class={cn("h-lg w-8 ta-c text-sm weight-400 text-muted", className)}
   {...rest}
 />

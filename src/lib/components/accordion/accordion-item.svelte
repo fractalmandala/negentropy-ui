@@ -15,8 +15,6 @@
 
 <AccordionItemPrimitive
   class={cn(
-    "group-data-[variant=bordered]/accordion:border-b group-data-[variant=bordered]/accordion:border-line",
-    "group-data-[variant=cards]/accordion:rounded-lg group-data-[variant=cards]/accordion:border group-data-[variant=cards]/accordion:border-line group-data-[variant=cards]/accordion:bg-surface group-data-[variant=cards]/accordion:px-3",
     className,
   )}
   {...rest}

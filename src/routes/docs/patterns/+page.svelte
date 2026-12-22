@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock } from "#docs"
   import { Button } from "#lib/components/button"
   import { Switch, SwitchThumb } from "#lib/components/switch"
   import { Tabs, TabsList, TabsTab, TabsPanel } from "#lib/components/tabs"

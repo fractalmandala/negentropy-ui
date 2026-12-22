@@ -7,6 +7,6 @@
 </script>
 
 <AlertDialogTitlePrimitive
-  class={cn("text-base font-semibold tracking-tight text-fg", className)}
+  class={cn("text-bs weight-600 ls-tight-bs text-primary", className)}
   {...rest}
 />

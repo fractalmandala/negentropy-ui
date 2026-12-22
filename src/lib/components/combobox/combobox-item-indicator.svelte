@@ -14,6 +14,6 @@
 </script>
 
 <ComboboxItemIndicatorPrimitive
-  class={cn("absolute end-2 flex size-3.5 items-center justify-center text-accent [&_svg]:size-3.5", className)}
+  class={cn("absolute row ycenter xcenter text-theme icon-sm", className)}
   {...rest}
 />

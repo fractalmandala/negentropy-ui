@@ -7,6 +7,6 @@
 </script>
 
 <PaginationListPrimitive
-  class={cn("flex flex-wrap items-center justify-center gap-1", className)}
+  class={cn("row wrap ycenter xcenter gap-xs", className)}
   {...rest}
 />

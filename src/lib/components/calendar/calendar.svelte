@@ -25,7 +25,7 @@
   bind:value={value}
   bind:month={month}
   class={cn(
-    "flex w-fit max-w-full flex-col gap-1.5 rounded-lg border border-line bg-surface p-2.5 text-sm text-fg shadow-sm data-[disabled]:text-faint",
+    "box wmax gap-xs radius-bs border bg-surface pad-sm text-md text-primary shad-sm",
     className,
   )}
   {...rest}

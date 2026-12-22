@@ -15,7 +15,7 @@
 
 <DatePickerPresetPrimitive
   class={cn(
-    "inline-flex h-8 items-center justify-center rounded-md px-2.5 text-sm text-muted transition-colors hover:bg-elevated hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:pointer-events-none disabled:opacity-40 data-[disabled]:pointer-events-none data-[disabled]:opacity-40 data-[selected]:bg-accent-soft data-[selected]:font-medium data-[selected]:text-fg",
+    "inline-flex h-lg ycenter xcenter radius-md px-sm text-md text-muted hover-bg-panel hover-text-primary",
     className,
   )}
   {...rest}

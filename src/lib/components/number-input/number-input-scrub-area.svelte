@@ -15,7 +15,7 @@
 
 <NumberInputScrubAreaPrimitive
   class={cn(
-    "inline-flex cursor-ew-resize items-center gap-2 text-sm text-muted select-none data-[orientation=vertical]:cursor-ns-resize data-[scrubbing]:text-fg data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50",
+    "inline-flex ycenter gap-sm text-sm text-muted select-none",
     className,
   )}
   {...rest}

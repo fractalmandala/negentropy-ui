@@ -15,7 +15,7 @@
 
 <ComboboxClearPrimitive
   class={cn(
-    "inline-flex size-6 shrink-0 items-center justify-center rounded-sm text-muted transition-colors hover:bg-elevated hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[disabled]:pointer-events-none data-[disabled]:opacity-50 [&_svg]:size-3.5",
+    "inline-flex h-md square shrink-0 ycenter xcenter radius-sm text-muted hover-bg-panel hover-text-primary icon-sm",
     className,
   )}
   {...rest}

@@ -8,6 +8,6 @@
 </script>
 
 <SliderThumbPrimitive
-  class={cn("size-4 rounded-full border-2 border-accent bg-bg shadow-sm transition-colors hover:bg-elevated has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-ring data-[dragging]:bg-elevated data-[disabled]:border-line-strong data-[disabled]:shadow-none", className)}
+  class={cn("h-xs square radius-full border-2 border-strong bg shad-sm hover-bg-panel field-ring", className)}
   {...rest}
 />

@@ -10,6 +10,6 @@
 </script>
 
 <AutocompleteListPrimitive
-  class={cn("min-h-0 flex-1 scroll-py-2 overflow-y-auto overscroll-contain outline-none", className)}
+  class={cn("hmin0 grow scroll-pad-sm scroll-y overscroll-contain focus-none", className)}
   {...rest}
 />

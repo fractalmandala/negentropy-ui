@@ -10,6 +10,6 @@
 </script>
 
 <FieldDescriptionPrimitive
-  class={cn("text-sm leading-relaxed text-muted data-[disabled]:opacity-50", className)}
+  class={cn("text-md lh16 text-muted", className)}
   {...rest}
 />

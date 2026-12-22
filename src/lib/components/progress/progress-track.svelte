@@ -5,12 +5,12 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "group/progress relative flex w-full box-border overflow-hidden rounded-full border border-line bg-elevated",
+    base: "relative row wfull overflow-hidden radius-full border bg-panel",
     variants: {
       size: {
-        sm: "h-2.5 p-px",
-        md: "h-3.5 p-[2px]",
-        lg: "h-5 p-[3px]",
+        sm: "",
+        md: "",
+        lg: "",
       },
     },
     defaults: { size: "md" },

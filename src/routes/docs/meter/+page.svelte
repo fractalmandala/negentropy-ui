@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#docs"
   import { Meter, MeterLabel, MeterValue, MeterTrack, MeterIndicator } from "#lib/components/meter"
 
   const installCode = `import { Meter, MeterLabel, MeterValue, MeterTrack, MeterIndicator } from "#lib/components/meter"`

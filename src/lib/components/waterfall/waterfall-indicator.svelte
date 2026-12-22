@@ -15,8 +15,7 @@
 
 <WaterfallIndicatorPrimitive
   class={cn(
-    "flex shrink-0 text-muted [&>svg]:size-4 [&>svg]:transition-transform",
-    "data-[expanded]:[&>svg]:rotate-90 rtl:[&>svg]:-scale-x-100",
+    "row shrink-0 text-muted",
     className,
   )}
   {...rest}

@@ -7,6 +7,6 @@
 </script>
 
 <PopoverDescriptionPrimitive
-  class={cn("text-sm leading-relaxed text-muted", className)}
+  class={cn("text-md lh16 text-muted", className)}
   {...rest}
 />

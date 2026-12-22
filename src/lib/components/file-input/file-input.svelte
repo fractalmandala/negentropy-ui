@@ -16,6 +16,6 @@
 
 <FileInputPrimitive
   bind:value={value}
-  class={cn("flex w-full max-w-80 min-w-0 flex-col items-start gap-3", className)}
+  class={cn("box wfull min0 ytop gap-md", className)}
   {...rest}
 />

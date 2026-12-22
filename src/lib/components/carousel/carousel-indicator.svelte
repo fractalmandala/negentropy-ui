@@ -15,7 +15,7 @@
 
 <CarouselIndicatorPrimitive
   class={cn(
-    "h-2 w-2 shrink-0 rounded-full bg-line-strong transition-all hover:bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[selected]:w-5 data-[selected]:bg-accent data-[selected]:hover:bg-accent",
+    "shrink-0 radius-full bg-line-strong hover-bg-muted",
     className,
   )}
   {...rest}

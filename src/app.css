@@ -1,41 +1,37 @@
-@import "tailwindcss";
+/* The system, then this project's theme and extension layer. */
+@import "@fractaldesign/fractalstyler/styles";
 @import "./lib/theme.css";
+@import "./lib/fractalstyler.css";
 
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: var(--n-bg);
-  color: var(--n-fg);
+  background-color: var(--bg);
+  color: var(--text-primary);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: var(--n-accent);
-  color: var(--n-accent-fg);
-}
-
-/* Consistent, visible focus for every interactive element. */
-:where(a, button, input, textarea, select, [tabindex]):focus-visible {
-  outline: 2px solid var(--n-ring);
-  outline-offset: 2px;
+  background: var(--theme-color);
+  color: var(--on-theme);
 }
 
 /* Thin scrollbars that match the theme. */
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--n-line-strong) transparent;
+  scrollbar-color: var(--border-strong) transparent;
 }
 *::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 *::-webkit-scrollbar-thumb {
-  background: var(--n-line-strong);
-  border-radius: 999px;
+  background: var(--border-strong);
+  border-radius: var(--radius-full);
 }
 *::-webkit-scrollbar-track {
   background: transparent;

@@ -9,12 +9,12 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "inline-flex h-9 items-center justify-center gap-2 rounded-md px-4 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:pointer-events-none disabled:opacity-50 data-[pending]:cursor-wait [&_svg]:size-4 [&_svg]:shrink-0",
+    base: "inline-flex h-lg ycenter xcenter gap-sm radius-md px-bs text-sm weight-500 icon",
     variants: {
       tone: {
-        solid: "bg-accent text-accent-fg hover:bg-accent-hover",
-        danger: "bg-danger text-danger-fg hover:opacity-90",
-        outline: "border border-line-strong bg-transparent text-fg hover:bg-elevated",
+        solid: "themed hover-bg-theme",
+        danger: "danger hover-dim",
+        outline: "border border-strong text-primary",
       },
     },
     defaults: { tone: "solid" },

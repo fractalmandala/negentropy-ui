@@ -14,6 +14,6 @@
 </script>
 
 <AvatarFallbackPrimitive
-  class={cn("flex size-full items-center justify-center font-medium [&_svg]:size-1/2", className)}
+  class={cn("row full ycenter xcenter weight-500 icon", className)}
   {...rest}
 />

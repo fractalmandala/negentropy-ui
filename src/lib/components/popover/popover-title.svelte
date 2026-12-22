@@ -7,6 +7,6 @@
 </script>
 
 <PopoverTitlePrimitive
-  class={cn("text-sm leading-5 font-semibold text-fg", className)}
+  class={cn("text-md lh13 weight-600 text-primary", className)}
   {...rest}
 />

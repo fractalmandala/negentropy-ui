@@ -9,14 +9,14 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "inline-flex size-9 shrink-0 items-center justify-center rounded-md transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[disabled]:cursor-default data-[disabled]:opacity-40 [&_svg]:size-4 [&_svg]:shrink-0",
+    base: "inline-flex h-lg square shrink-0 ycenter xcenter radius-md icon",
     variants: {
       variant: {
         outline:
-          "border border-line bg-surface text-fg hover:bg-elevated data-[disabled]:hover:bg-surface",
-        ghost: "bg-transparent text-fg hover:bg-elevated data-[disabled]:hover:bg-transparent",
+          "border bg-surface text-primary",
+        ghost: "text-primary hover-bg-panel",
         solid:
-          "bg-accent text-accent-fg hover:bg-accent-hover data-[disabled]:hover:bg-accent",
+          "themed hover-bg-theme",
       },
     },
     defaults: { variant: "outline" },

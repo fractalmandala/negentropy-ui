@@ -9,10 +9,10 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "inline-flex items-center gap-1 data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch",
+    base: "inline-flex ycenter gap-xs",
     variants: {
       variant: {
-        pills: "rounded-lg bg-elevated p-1",
+        pills: "radius-bs bg-panel pad-xs",
         plain: "",
       },
     },

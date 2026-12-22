@@ -15,9 +15,7 @@
 
 <CommandItemPrimitive
   class={cn(
-    "group/item flex cursor-default items-center gap-2 rounded-md px-2.5 py-2 text-sm text-fg select-none",
-    "data-[highlighted]:bg-elevated data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[pending]:cursor-wait",
-    "[&>svg]:ms-auto [&>svg]:size-3.5 [&>svg]:shrink-0 [&>svg]:text-faint",
+    "row cursor-default ycenter gap-sm radius-md px-sm py-sm text-md text-primary select-none",
     className,
   )}
   {...rest}

@@ -15,8 +15,7 @@
 
 <WaterfallCellPrimitive
   class={cn(
-    "w-16 flex-none self-stretch content-center rounded-md text-muted tabular-nums outline-none",
-    "focus-visible:shadow-[inset_0_0_0_1px_var(--color-ring)]",
+    "shrink-0 self-stretch radius-md text-muted tabular-nums",
     className,
   )}
   {...rest}

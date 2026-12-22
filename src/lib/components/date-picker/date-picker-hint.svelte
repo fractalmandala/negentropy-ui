@@ -13,6 +13,6 @@
 </script>
 
 <DatePickerHintPrimitive
-  class={cn("min-h-4 text-xs tabular-nums text-muted", className)}
+  class={cn("text-sm tabular-nums text-muted", className)}
   {...rest}
 />

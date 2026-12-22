@@ -8,9 +8,9 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "group/number flex w-full items-center rounded-md border border-line bg-surface p-0.5 transition-colors has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-ring data-[disabled]:opacity-50 data-[readonly]:bg-elevated",
+    base: "row wfull ycenter radius-md border bg-surface pad-xs field-ring",
     variants: {
-      size: { sm: "h-8", md: "h-9", lg: "h-11" },
+      size: { sm: "h-lg", md: "h-lg", lg: "h-xl" },
     },
     defaults: { size: "md" },
   })

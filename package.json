@@ -1,13 +1,16 @@
 {
   "name": "@fractaldesign/negentropy-ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Negentropy UI — a SvelteKit component library generated via the Vercel ui-sdk.",
   "license": "MIT",
   "author": "Fractalmandala",
   "type": "module",
   "imports": {
     "#lib": "./src/lib",
-    "#lib/*": "./src/lib/*"
+    "#lib/*": "./src/lib/*",
+    "#docs": "./src/docs/kit/index.ts",
+    "#docs/*": "./src/docs/*",
+    "#site/*": "./src/site/*"
   },
   "svelte": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -21,7 +24,7 @@
     "component-library",
     "ui",
     "ui-sdk",
-    "tailwindcss",
+    "fractalstyler",
     "design-system"
   ],
   "repository": {
@@ -41,10 +44,13 @@
     "preview": "vite preview",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "registry": "node scripts/build-registry.mjs",
-    "new": "node scripts/new-component.mjs",
     "validate": "node scripts/build-registry.mjs && node scripts/validate.mjs",
+    "validate:docs": "node scripts/build-registry.mjs && node scripts/validate-docs.mjs",
+    "new": "node scripts/new-component.mjs",
     "smoke": "node scripts/smoke.mjs",
-    "proof": "pnpm registry && pnpm check && pnpm validate && pnpm build && pnpm smoke",
+    "smoke:docs": "node scripts/smoke.mjs documentation",
+    "proof": "pnpm registry && pnpm check && pnpm validate && pnpm build && node scripts/smoke.mjs docs",
+    "proof:docs": "pnpm registry && pnpm validate:docs && pnpm build && pnpm smoke:docs",
     "package": "pnpm registry && node scripts/build-exports.mjs && svelte-package --tsconfig ./tsconfig.package.json && node scripts/fix-dist-aliases.mjs",
     "prepack": "pnpm package",
     "prepublishOnly": "pnpm proof"
@@ -56,7 +62,7 @@
     "@ui-sdk/core": "0.1.0-beta.1",
     "@ui-sdk/svelte": "0.1.0-beta.1",
     "clsx": "^2.1.1",
-    "tailwind-merge": "^3.3.1"
+    "@fractaldesign/fractalstyler": "^2.2.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
@@ -64,17 +70,20 @@
     ]
   },
   "devDependencies": {
+    "@fractaldesign/fractalstyler": "^2.0.0",
+    "@fractaldesign/pop": "^0.2.1",
+    "@fractaldesign/pop-svelte": "^0.3.1",
     "@lucide/svelte": "^0.544.0",
     "@sveltejs/adapter-auto": "^6.1.0",
     "@sveltejs/adapter-cloudflare": "^8.0.2",
     "@sveltejs/kit": "^3.0.0",
     "@sveltejs/package": "^3.0.2",
     "@sveltejs/vite-plugin-svelte": "^7.2.0",
-    "@tailwindcss/vite": "^4.1.13",
     "@types/node": "^26.6.6",
+    "mdsvex": "^0.12.8",
+    "sass": "^1.108.2",
     "svelte": "^5.57.2",
     "svelte-check": "^4.6.0",
-    "tailwindcss": "^4.1.13",
     "typescript": "^6.0.3",
     "vite": "^8.3.0",
     "wrangler": "^4.160.1"
@@ -356,6 +365,7 @@
       "default": "./dist/components/image-cropper/index.js"
     },
     "./theme.css": "./dist/theme.css",
+    "./fractalstyler.css": "./dist/fractalstyler.css",
     "./package.json": "./package.json"
   }
 }

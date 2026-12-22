@@ -9,9 +9,9 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "group/password flex w-full items-center gap-1 rounded-md border border-line bg-surface px-3 transition-colors has-[input:focus-visible]:outline-2 has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-ring data-[disabled]:opacity-50 data-[readonly]:bg-elevated",
+    base: "row wfull ycenter gap-xs radius-md border bg-surface px-md field-ring",
     variants: {
-      size: { sm: "h-8", md: "h-9", lg: "h-11" },
+      size: { sm: "h-lg", md: "h-lg", lg: "h-xl" },
     },
     defaults: { size: "md" },
   })

@@ -1,154 +1,212 @@
 <script lang="ts">
-  import "../app.css"
-  import { page } from "$app/state"
-  import registry from "#lib/registry.json"
-  import { Menu, X, Moon, Sun, Search } from "@lucide/svelte"
 
-  let { children } = $props()
+	import '../app.css';
+	import '@fractaldesign/fractalstyler/styles';
+	import { page } from '$app/state';
+	import { route } from '#site/routes.js'
+	import registry from '#lib/registry.json';
+	import { modeScript } from '#site/mode/mode.svelte.ts';
+	import ModeToggle from '#site/mode/ModeToggle.svelte';
+	import '#site/sitestyle.sass';
+	import { Menu, X, Moon, Sun, Search } from '@lucide/svelte';
 
-  let sidebarOpen = $state(false)
-  let query = $state("")
-  let theme = $state<"dark" | "light">("dark")
+	let { children } = $props();
 
-  $effect(() => {
-    if (typeof document !== "undefined") {
-      document.documentElement.dataset.theme = theme
-    }
-  })
+	let sidebarOpen = $state(false);
+	let query = $state('');
+	let theme = $state<'dark' | 'light'>('light');
 
-  const grouped = $derived.by(() => {
-    const q = query.trim().toLowerCase()
-    const match = (c: { name: string; slug: string; description: string }) =>
-      !q || c.name.toLowerCase().includes(q) || c.slug.includes(q) || c.description.toLowerCase().includes(q)
-    return registry.categories
-      .map((cat) => ({
-        cat,
-        items: registry.components.filter((c) => c.category === cat && match(c)),
-      }))
-      .filter((g) => g.items.length > 0)
-  })
+	const isDocs = $derived(route.isSegmentAt(0, 'documentation'))
 
-  const current = $derived(page.url.pathname)
+	$effect(() => {
+		if (typeof document !== 'undefined') {
+			document.documentElement.dataset.theme = theme;
+		}
+	});
 
-  const guides = [
-    { href: "/docs", label: "Overview" },
-    { href: "/docs/getting-started", label: "Getting started" },
-    { href: "/docs/theming", label: "Theming" },
-    { href: "/docs/patterns", label: "Usage patterns" },
-  ]
+	const grouped = $derived.by(() => {
+		const q = query.trim().toLowerCase();
+		const match = (c: { name: string; slug: string; description: string }) =>
+			!q ||
+			c.name.toLowerCase().includes(q) ||
+			c.slug.includes(q) ||
+			c.description.toLowerCase().includes(q);
+		return registry.categories
+			.map((cat) => ({
+				cat,
+				items: registry.components.filter((c) => c.category === cat && match(c))
+			}))
+			.filter((g) => g.items.length > 0);
+	});
+
+	const current = $derived(page.url.pathname);
+
+	const guides = [
+		{ href: '/documentation', label: 'Overview' },
+		{ href: '/documentation/getting-started', label: 'Getting started' },
+		{ href: '/documentation/theming', label: 'Theming' },
+		{ href: '/documentation/patterns', label: 'Usage patterns' }
+	];
+
+	// Section ids match <Section id> in each md page; the validator gates keep
+	// component pages on this exact set and guides on their own list.
+	type TocEntry = { id: string; title: string };
+
+	const COMPONENT_TOC: TocEntry[] = [
+		{ id: 'installation', title: 'Installation' },
+		{ id: 'usage', title: 'Usage' },
+		{ id: 'demos', title: 'Demos' },
+		{ id: 'variants', title: 'Variants' },
+		{ id: 'api', title: 'API reference' },
+		{ id: 'accessibility', title: 'Accessibility' }
+	];
+
+	const GUIDE_TOC: Record<string, TocEntry[]> = {
+		'getting-started': [
+			{ id: 'overview', title: 'Overview' },
+			{ id: 'requirements', title: 'Requirements' },
+			{ id: 'installation', title: 'Installation' },
+			{ id: 'first-component', title: 'Your first component' },
+			{ id: 'next-steps', title: 'Next steps' }
+		],
+		theming: [
+			{ id: 'overview', title: 'How the theme works' },
+			{ id: 'tokens', title: 'The tokens' },
+			{ id: 'themes', title: 'Dark and light' },
+			{ id: 'customization', title: 'Customizing' }
+		],
+		patterns: [
+			{ id: 'overview', title: 'The shape' },
+			{ id: 'parts', title: 'Root and parts' },
+			{ id: 'styling', title: 'Class merging and variants' },
+			{ id: 'snippets', title: 'render and children snippets' },
+			{ id: 'controlled', title: 'Controlled state' },
+			{ id: 'state', title: 'Styling from data attributes' }
+		]
+	};
+
+	const docSlug = $derived(current.slice('/documentation/'.length));
+	const toc = $derived(current === '/documentation' ? [] : (GUIDE_TOC[docSlug] ?? COMPONENT_TOC));
+
+	let activeSection = $state('');
+
+	$effect(() => {
+		const entries = toc;
+		if (typeof document === 'undefined' || entries.length === 0) return;
+		const sections = entries
+			.map((e) => document.getElementById(e.id))
+			.filter((el): el is HTMLElement => el !== null);
+		if (sections.length === 0) return;
+		const observer = new IntersectionObserver(
+			(records) => {
+				for (const r of records) {
+					if (r.isIntersecting) {
+						activeSection = r.target.id;
+						break;
+					}
+				}
+			},
+			{ rootMargin: '0px 0px -70% 0px' }
+		);
+		for (const s of sections) observer.observe(s);
+		return () => observer.disconnect();
+	});
 </script>
 
-<div class="min-h-screen">
-  <!-- Top bar -->
-  <header class="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur">
-    <div class="flex h-14 items-center gap-3 px-4">
-      <button
-        type="button"
-        class="rounded-md p-2 text-muted hover:bg-elevated hover:text-fg lg:hidden"
-        onclick={() => (sidebarOpen = !sidebarOpen)}
-        aria-label="Toggle navigation"
-      >
-        {#if sidebarOpen}<X size={18} />{:else}<Menu size={18} />{/if}
-      </button>
+<svelte:head>
+	{@html `<script>${modeScript()}<\/script>`}
+</svelte:head>
 
-      <a href="/" class="flex items-center gap-2.5">
-        <span class="flex h-7 w-7 items-center justify-center rounded-md bg-accent font-mono text-sm font-bold text-accent-fg">N</span>
-        <span class="text-[15px] font-semibold tracking-tight">Negentropy UI</span>
-      </a>
-
-      <span class="hidden rounded-full border border-line bg-elevated px-2 py-0.5 font-mono text-[11px] text-muted sm:inline">
-        {registry.count} components
-      </span>
-
-      <div class="ml-auto flex items-center gap-2">
-        <span class="hidden font-mono text-[11px] text-faint md:inline">powered by ui-sdk</span>
-        <button
-          type="button"
-          class="rounded-md p-2 text-muted transition-colors hover:bg-elevated hover:text-fg"
-          onclick={() => (theme = theme === "dark" ? "light" : "dark")}
-          aria-label="Toggle color theme"
-        >
-          {#if theme === "dark"}<Sun size={17} />{:else}<Moon size={17} />{/if}
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <div class="mx-auto flex max-w-[1400px]">
-    <!-- Sidebar -->
-    <aside
-      class="fixed inset-y-0 left-0 z-30 w-72 transform border-r border-line bg-bg pt-14 transition-transform lg:sticky lg:top-14 lg:z-0 lg:h-[calc(100vh-3.5rem)] lg:translate-x-0 lg:pt-0 {sidebarOpen ? 'translate-x-0' : '-translate-x-full'}"
-    >
-      <div class="flex h-full flex-col overflow-y-auto p-4">
-        <div class="relative mb-4">
-          <Search size={15} class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-faint" />
-          <input
-            type="search"
-            bind:value={query}
-            placeholder="Search components…"
-            class="w-full rounded-md border border-line bg-surface py-2 pl-9 pr-3 text-sm text-fg placeholder:text-faint focus-visible:outline-2 focus-visible:outline-ring"
-            aria-label="Search components"
-          />
-        </div>
-
-        <nav class="space-y-5" aria-label="Documentation">
-          <div>
-            <h2 class="mb-1.5 px-2 text-[11px] font-semibold uppercase tracking-wider text-faint">Guides</h2>
-            <ul class="space-y-0.5">
-              {#each guides as g (g.href)}
-                {@const active = current === g.href}
-                <li>
-                  <a
-                    href={g.href}
-                    onclick={() => (sidebarOpen = false)}
-                    class="block rounded-md px-2 py-1.5 text-[13px] transition-colors {active ? 'bg-accent-soft font-medium text-accent' : 'text-muted hover:bg-elevated hover:text-fg'}"
-                    aria-current={active ? "page" : undefined}
-                  >
-                    {g.label}
-                  </a>
-                </li>
-              {/each}
-            </ul>
-          </div>
-
-          {#each grouped as group (group.cat)}
-            <div>
-              <h2 class="mb-1.5 px-2 text-[11px] font-semibold uppercase tracking-wider text-faint">{group.cat}</h2>
-              <ul class="space-y-0.5">
-                {#each group.items as c (c.slug)}
-                  {@const active = current === `/docs/${c.slug}`}
-                  <li>
-                    <a
-                      href={`/docs/${c.slug}`}
-                      onclick={() => (sidebarOpen = false)}
-                      class="block rounded-md px-2 py-1.5 text-[13px] transition-colors {active ? 'bg-accent-soft font-medium text-accent' : 'text-muted hover:bg-elevated hover:text-fg'}"
-                      aria-current={active ? "page" : undefined}
-                    >
-                      {c.name}
-                    </a>
-                  </li>
-                {/each}
-              </ul>
-            </div>
-          {/each}
-        </nav>
-      </div>
-    </aside>
-
-    {#if sidebarOpen}
-      <button
-        type="button"
-        class="fixed inset-0 z-20 bg-black/50 lg:hidden"
-        onclick={() => (sidebarOpen = false)}
-        aria-label="Close navigation"
-      ></button>
-    {/if}
-
-    <!-- Content -->
-    <main class="min-w-0 flex-1 px-5 py-8 lg:px-10">
-      <div class="mx-auto max-w-3xl">
-        {@render children()}
-      </div>
-    </main>
-  </div>
+<div class="app-shell">
+	<!-- Top bar -->
+	<header class="app-header bg-main wfull row ycenter gap-bs bb">
+		<a class="logo-link row ycenter gap-sm" href="/">
+			<img class="logomotif" src="/images/negentropy-black.webp" alt="logomotif" />
+		</a>
+		<div class="row ycenter gap-bs grow"></div>
+		<div class="row ycenter gap-bs">
+			<nav class="row header-nav gap-bs ycenter">
+				<a href="/documentation">DOCUMENTATION</a>
+			</nav>
+			<div class="row ycenter gap-xs">
+				<button
+				type="button"
+				class="btn-header-menu"
+				onclick={() => (sidebarOpen = !sidebarOpen)}
+				aria-label="Toggle navigation"
+			>
+				{#if sidebarOpen}<X size={18} />{:else}<Menu size={18} />{/if}
+			</button>
+			<ModeToggle/>
+			</div>
+		</div>
+	</header>
+	<main class="app-main bg-main">
+		{#if isDocs}
+		<aside class="sidebar-left px-bs py-2xl">
+			<div class="box gap-lg">
+				<input
+					type="search"
+					bind:value={query}
+					placeholder="Search components…"
+					class="w-full rounded-md border border-line bg-surface py-2 pl-9 pr-3 text-sm text-fg placeholder:text-faint focus-visible:outline-2 focus-visible:outline-ring"
+					aria-label="Search components"
+				/>
+			<nav class="nav-section">
+				<span class="nav-header text-muted">GUIDES</span>
+				<div class="box">
+					{#each guides as g (g.href)}
+						{@const active = current === g.href}
+						<a class="nav-link-sm" href={g.href}>
+							{g.label}
+						</a>
+					{/each}
+				</div>
+			</nav>
+			{#each grouped as group (group.cat)}
+				<nav class="nav-section">
+					<span class="nav-header text-muted">{group.cat}</span>
+					<div class="box">
+						{#each group.items as c (c.slug)}
+							{@const active = current === `/documentation/${c.slug}`}
+							<a class="nav-link-sm" href={`/documentation/${c.slug}`}>
+								{c.name}
+							</a>
+						{/each}
+					</div>
+				</nav>
+			{/each}
+			</div>
+		</aside>
+		{/if}
+		<section class="main-section">
+			{@render children()}
+		</section>
+		{#if isDocs}
+		<aside class="sidebar-right px-bs py-2xl">
+			{#if toc.length > 0}
+				<nav class="box gap-sm">
+					<span class="nav-header text-muted">ON THIS PAGE</span>
+					<div class="box">
+						{#each toc as s (s.id)}
+							<a
+								class="nav-link-sm toc-link"
+								href={`#${s.id}`}
+								aria-current={activeSection === s.id ? 'true' : undefined}
+							>
+								{s.title}
+							</a>
+						{/each}
+					</div>
+				</nav>
+			{/if}
+		</aside>
+		{/if}
+	</main>
 </div>
+
+<style>
+	.toc-link[aria-current='true'] {
+		color: var(--color-accent);
+	}
+</style>

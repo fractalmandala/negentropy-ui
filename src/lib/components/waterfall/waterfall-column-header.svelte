@@ -8,9 +8,7 @@
 
 <WaterfallColumnHeaderPrimitive
   class={cn(
-    "w-16 flex-none",
-    "first:flex first:min-w-24 first:flex-[0_1_11rem] first:items-center first:gap-1 first:overflow-hidden first:whitespace-nowrap",
-    "last:relative last:min-w-0 last:flex-1 last:basis-40 last:self-stretch",
+    "shrink-0",
     className,
   )}
   {...rest}

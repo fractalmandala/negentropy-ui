@@ -11,7 +11,7 @@
 
 <CarouselContentPrimitive
   class={cn(
-    "flex gap-4 data-[orientation=vertical]:h-full data-[orientation=vertical]:flex-col",
+    "row gap-bs",
     className,
   )}
   {...rest}

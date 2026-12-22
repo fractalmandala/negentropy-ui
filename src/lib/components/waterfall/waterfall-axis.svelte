@@ -13,4 +13,4 @@
   }: PartProps<"div", WaterfallAxisState> & WaterfallAxisProps = $props()
 </script>
 
-<WaterfallAxisPrimitive class={cn("@container relative h-full", className)} {...rest} />
+<WaterfallAxisPrimitive class={cn("relative", className)} {...rest} />

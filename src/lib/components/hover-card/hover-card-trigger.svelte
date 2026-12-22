@@ -15,7 +15,7 @@
 
 <HoverCardTriggerPrimitive
   class={cn(
-    "rounded-xs font-medium text-fg underline decoration-line underline-offset-3 transition-colors hover:decoration-fg data-[open]:decoration-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+    "radius-xs weight-500 text-primary hover-underline-primary",
     className,
   )}
   {...rest}

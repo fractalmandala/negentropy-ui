@@ -9,13 +9,13 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "relative inline-grid shrink-0 place-items-center overflow-hidden rounded-full bg-elevated text-muted outline-1 -outline-offset-1 outline-line select-none data-[loading-status=error]:bg-accent-soft data-[loading-status=error]:text-accent",
+    base: "relative inline-grid shrink-0 center overflow-hidden radius-full bg-panel text-muted select-none",
     variants: {
       size: {
-        sm: "size-8 text-xs",
-        md: "size-10 text-sm",
-        lg: "size-12 text-base",
-        xl: "size-16 text-xl",
+        sm: "h-lg square text-sm",
+        md: "h-xl square text-md",
+        lg: "h-2xl square text-bs",
+        xl: "h-3xl square text-xl",
       },
     },
     defaults: { size: "md" },

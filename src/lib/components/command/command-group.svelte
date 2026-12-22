@@ -10,6 +10,6 @@
 </script>
 
 <CommandGroupPrimitive
-  class={cn("flex flex-col gap-0.5 py-1 [&:not(:has([data-slot=command-item]))]:hidden", className)}
+  class={cn("box gap-xs py-xs", className)}
   {...rest}
 />

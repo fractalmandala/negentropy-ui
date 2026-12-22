@@ -13,6 +13,6 @@
 </script>
 
 <ProgressValuePrimitive
-  class={cn("ms-auto text-sm text-muted tabular-nums", className)}
+  class={cn("ml-auto text-sm text-muted tabular-nums", className)}
   {...rest}
 />

@@ -15,8 +15,7 @@
 
 <NavigationMenuViewportPrimitive
   class={cn(
-    "group/viewport z-50 h-[var(--viewport-height)] w-[var(--viewport-width)] origin-[var(--transform-origin)] overflow-hidden rounded-lg border border-line bg-surface text-fg shadow-lg outline-none",
-    "transition-[opacity,width,height] duration-200 data-[starting-style]:opacity-0 data-[ending-style]:opacity-0",
+    "z-modal overflow-hidden radius-bs border bg-surface text-primary shad-lg",
     className,
   )}
   {...rest}

@@ -15,8 +15,7 @@
 
 <ResizablePanelPrimitive
   class={cn(
-    "flex min-h-0 min-w-0 flex-col gap-1 overflow-hidden p-4",
-    "[&>h3]:truncate [&:has(>[data-slot=resizable])]:p-0",
+    "box hmin0 min0 gap-xs overflow-hidden pad-bs",
     className,
   )}
   {...rest}

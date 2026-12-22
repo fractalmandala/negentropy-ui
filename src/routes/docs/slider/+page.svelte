@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#lib/docs"
+  import { PageHeader, Section, Demo, CodeBlock, PropsTable } from "#docs"
   import { Slider, SliderControl, SliderTrack, SliderIndicator, SliderThumb, SliderValue } from "#lib/components/slider"
   import { Field, FieldLabel } from "#lib/components/field"
   import { Button } from "#lib/components/button"

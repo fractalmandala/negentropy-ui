@@ -15,7 +15,7 @@
 
 <NumberInputDecrementPrimitive
   class={cn(
-    "inline-flex h-full aspect-square shrink-0 items-center justify-center rounded-sm text-muted transition-colors select-none hover:bg-elevated hover:text-fg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring data-[disabled]:pointer-events-none data-[disabled]:opacity-40 [&_svg]:size-3.5",
+    "inline-flex hfull square shrink-0 ycenter xcenter radius-sm text-muted select-none hover-bg-panel hover-text-primary icon-sm",
     className,
   )}
   {...rest}

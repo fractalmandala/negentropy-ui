@@ -5,12 +5,12 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "group/radio inline-flex shrink-0 items-center justify-center rounded-full border border-line-strong bg-surface transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[checked]:border-accent data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50 data-[readonly]:cursor-default",
+    base: "inline-flex shrink-0 ycenter xcenter radius-full border border-strong bg-surface",
     variants: {
       size: {
-        sm: "size-3.5",
-        md: "size-4",
-        lg: "size-5",
+        sm: "h-xs square",
+        md: "h-sm square",
+        lg: "h-md square",
       },
     },
     defaults: { size: "md" },

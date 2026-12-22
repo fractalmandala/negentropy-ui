@@ -15,7 +15,7 @@
 
 <MenuItemIconPrimitive
   class={cn(
-    "inline-flex shrink-0 text-muted transition-colors group-data-[highlighted]/item:text-fg [&_svg]:size-4",
+    "inline-flex shrink-0 text-muted icon",
     className,
   )}
   {...rest}

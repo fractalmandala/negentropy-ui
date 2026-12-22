@@ -5,12 +5,12 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "inline-flex h-9 min-w-9 items-center justify-center rounded-md px-2 text-sm font-medium tabular-nums transition-colors",
+    base: "inline-flex h-lg ycenter xcenter radius-md px-sm text-md weight-500 tabular-nums",
     variants: {
       variant: {
-        soft: "text-muted hover:bg-elevated hover:text-fg data-[current]:bg-accent-soft data-[current]:text-accent",
-        solid: "text-muted hover:bg-elevated hover:text-fg data-[current]:bg-accent data-[current]:text-accent-fg",
-        outline: "border border-line text-muted hover:bg-elevated hover:text-fg data-[current]:border-accent data-[current]:text-accent",
+        soft: "text-muted hover-bg-panel hover-text-primary",
+        solid: "text-muted hover-bg-panel hover-text-primary",
+        outline: "border text-muted hover-bg-panel hover-text-primary",
       },
     },
     defaults: { variant: "soft" },
@@ -23,6 +23,7 @@
 </script>
 
 <PaginationLinkPrimitive
+  data-variant={variant}
   class={cn(styles({ variant }), className)}
   {...rest}
 />

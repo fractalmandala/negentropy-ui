@@ -14,6 +14,6 @@
 </script>
 
 <TreeGroupPrimitive
-  class={cn("flex flex-col gap-px", className)}
+  class={cn("box", className)}
   {...rest}
 />

@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"img", AvatarState> = $props()
 </script>
 
-<AvatarImagePrimitive class={cn("size-full object-cover", className)} {...rest} />
+<AvatarImagePrimitive class={cn("full fit-cover", className)} {...rest} />

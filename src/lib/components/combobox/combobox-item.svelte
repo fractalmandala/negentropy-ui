@@ -15,7 +15,7 @@
 
 <ComboboxItemPrimitive
   class={cn(
-    "relative flex cursor-default items-center gap-2 rounded-sm py-1.5 pe-8 ps-2 text-sm text-fg outline-none select-none data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[highlighted]:bg-elevated data-[selected]:font-medium",
+    "relative row cursor-default ycenter gap-sm radius-sm py-xs pr-xl pl-sm text-md text-primary select-none",
     className,
   )}
   {...rest}

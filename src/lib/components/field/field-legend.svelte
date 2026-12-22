@@ -7,6 +7,6 @@
 </script>
 
 <FieldLegendPrimitive
-  class={cn("mb-1 p-0 text-[15px] font-semibold text-fg data-[disabled]:opacity-50", className)}
+  class={cn("mb-xs pad-none text-bs weight-600 text-primary", className)}
   {...rest}
 />

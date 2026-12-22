@@ -16,6 +16,6 @@
 
 <ImageCropperPrimitive
   bind:crop={crop}
-  class={cn("flex w-96 max-w-full flex-col gap-3 data-[mode=frame]:w-72", className)}
+  class={cn("box gap-md", className)}
   {...rest}
 />

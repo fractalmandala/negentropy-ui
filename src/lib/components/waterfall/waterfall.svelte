@@ -19,7 +19,7 @@
   bind:value={value}
   bind:expanded={expanded}
   class={cn(
-    "relative flex w-full max-w-2xl flex-col overflow-hidden rounded-lg border border-line bg-surface p-1 text-sm text-fg",
+    "box relative wfull overflow-hidden radius-bs border bg-surface pad-xs text-md text-primary",
     className,
   )}
   {...rest}

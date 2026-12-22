@@ -15,8 +15,7 @@
 
 <CommandItemIconPrimitive
   class={cn(
-    "flex shrink-0 text-muted [&_svg]:size-3.5",
-    "group-data-[highlighted]/item:text-fg group-data-[disabled]/item:text-fg",
+    "row shrink-0 text-muted icon-sm",
     className,
   )}
   {...rest}

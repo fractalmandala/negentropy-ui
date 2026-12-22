@@ -10,6 +10,6 @@
 </script>
 
 <DialogBackdropPrimitive
-  class={cn("fixed inset-0 z-50 bg-black/60 backdrop-blur-sm", className)}
+  class={cn("fixed cover z-modal", className)}
   {...rest}
 />

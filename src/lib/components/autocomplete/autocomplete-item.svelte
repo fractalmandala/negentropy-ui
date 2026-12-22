@@ -15,7 +15,7 @@
 
 <AutocompleteItemPrimitive
   class={cn(
-    "relative flex cursor-default items-center gap-2 rounded-sm px-2 py-1.5 text-sm text-fg outline-none select-none data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[highlighted]:bg-elevated",
+    "relative row cursor-default ycenter gap-sm radius-sm px-sm py-xs text-md text-primary select-none",
     className,
   )}
   {...rest}

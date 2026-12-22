@@ -10,4 +10,4 @@
   let { class: className, ...rest }: PartProps<"div", FieldState> & FieldOptions = $props()
 </script>
 
-<FieldPrimitive class={cn("flex w-full min-w-0 flex-col gap-2", className)} {...rest} />
+<FieldPrimitive class={cn("box wfull min0 gap-sm", className)} {...rest} />

@@ -16,7 +16,7 @@
 
 <FileInputItemRemovePrimitive
   class={cn(
-    "inline-grid size-6 shrink-0 place-items-center rounded-sm border-0 bg-transparent p-0 text-muted transition-colors hover:not-data-[disabled]:bg-elevated hover:not-data-[disabled]:text-fg data-[disabled]:invisible [&>svg]:size-3.5",
+    "inline-grid h-md square shrink-0 center radius-sm border-none pad-none text-muted",
     className,
   )}
   {...rest}

@@ -13,6 +13,6 @@
 </script>
 
 <TriggerMenuListPrimitive
-  class={cn("max-h-[min(16rem,var(--list-height,16rem))] overflow-y-auto p-1", className)}
+  class={cn("scroll-y pad-xs", className)}
   {...rest}
 />

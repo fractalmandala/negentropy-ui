@@ -15,11 +15,7 @@
 
 <HoverCardContentPrimitive
   class={cn(
-    "z-50 flex w-72 max-w-[calc(100vw-2rem)] flex-col gap-2 rounded-lg border border-line bg-surface p-4 text-sm text-fg shadow-xl outline-none",
-    "origin-[var(--transform-origin)] transition-[opacity,scale] duration-150 ease-out",
-    "data-[starting-style]:scale-[0.96] data-[starting-style]:opacity-0",
-    "data-[ending-style]:scale-[0.96] data-[ending-style]:opacity-0",
-    "motion-reduce:transition-none",
+    "box z-modal w-72 max-w-view gap-sm radius-bs border bg-surface pad-bs text-md text-primary shad-xl",
     className,
   )}
   {...rest}

@@ -9,11 +9,11 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "group/accordion flex w-full flex-col",
+    base: "box wfull",
     variants: {
       variant: {
-        bordered: "border-t border-line",
-        cards: "gap-2",
+        bordered: "bt",
+        cards: "gap-sm",
       },
     },
     defaults: { variant: "bordered" },

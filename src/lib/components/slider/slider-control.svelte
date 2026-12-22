@@ -7,6 +7,6 @@
 </script>
 
 <SliderControlPrimitive
-  class={cn("flex h-5 w-full touch-none items-center select-none data-[orientation=vertical]:h-full data-[orientation=vertical]:w-5 data-[orientation=vertical]:justify-center", className)}
+  class={cn("row h-md wfull touch-none ycenter select-none", className)}
   {...rest}
 />

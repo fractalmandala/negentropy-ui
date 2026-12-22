@@ -15,8 +15,7 @@
 
 <AccordionTriggerPrimitive
   class={cn(
-    "flex flex-1 items-center gap-2 rounded-sm px-1 py-3 text-left text-sm font-medium text-fg transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
-    "[&>svg]:shrink-0 [&>svg]:transition-transform [&>svg]:duration-200 [&[data-open]>svg]:rotate-180",
+    "row grow ycenter gap-sm radius-sm px-xs py-md ta-l text-md weight-500 text-primary hover-text-theme",
     className,
   )}
   {...rest}

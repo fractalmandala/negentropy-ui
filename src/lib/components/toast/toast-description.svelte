@@ -9,4 +9,4 @@
   }: PartProps<"div"> = $props()
 </script>
 
-<ToastDescriptionPrimitive class={cn("min-w-0 text-sm text-muted", className)} {...rest} />
+<ToastDescriptionPrimitive class={cn("min0 text-md text-muted", className)} {...rest} />

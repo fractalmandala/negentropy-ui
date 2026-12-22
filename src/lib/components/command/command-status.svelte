@@ -10,6 +10,6 @@
 </script>
 
 <CommandStatusPrimitive
-  class={cn("shrink-0 border-b border-line px-3 py-1.5 text-xs text-muted", className)}
+  class={cn("shrink-0 bb px-md py-xs text-sm text-muted", className)}
   {...rest}
 />

@@ -9,12 +9,11 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:self-stretch",
+    base: "shrink-0",
     variants: {
       variant: {
         solid: "bg-line",
-        dashed:
-          "border-dashed border-line bg-transparent data-[orientation=horizontal]:border-t data-[orientation=vertical]:border-l",
+        dashed: "",
       },
     },
     defaults: { variant: "solid" },
@@ -31,4 +30,4 @@
     } = $props()
 </script>
 
-<SeparatorPrimitive class={cn(styles({ variant }), className)} {...rest} />
+<SeparatorPrimitive data-variant={variant} class={cn(styles({ variant }), className)} {...rest} />

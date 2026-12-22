@@ -11,7 +11,7 @@
 
 <TokenInputTokenPrimitive
   class={cn(
-    "inline-flex h-[22px] items-center gap-1 rounded-sm border border-line bg-elevated px-2 align-[1px] text-xs leading-5 whitespace-nowrap text-fg data-[selected]:border-fg data-[selected]:bg-accent-soft data-[pending]:text-muted data-[unresolved]:text-muted data-[disabled]:opacity-50 [&_svg]:size-3.5 [&_svg]:shrink-0 [&_svg]:text-muted",
+    "inline-flex ycenter gap-xs radius-sm border bg-panel px-sm text-xs lh13 nowrap text-primary icon-sm icon",
     className,
   )}
   {...rest}

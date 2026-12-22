@@ -15,7 +15,7 @@
 
 <ToolbarPrimitive
   class={cn(
-    "inline-flex w-fit max-w-full flex-wrap items-center gap-0.5 rounded-lg border border-line bg-surface p-1 data-[orientation=vertical]:flex-col data-[disabled]:opacity-60",
+    "inline-flex wmax wfull wrap ycenter gap-xs radius-bs border bg-surface pad-xs",
     className,
   )}
   {...rest}

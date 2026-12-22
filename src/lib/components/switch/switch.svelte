@@ -9,12 +9,12 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "group/switch relative inline-flex shrink-0 items-center rounded-full bg-line-strong p-0.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[checked]:bg-accent data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50 data-[readonly]:cursor-default",
+    base: "relative inline-flex shrink-0 ycenter radius-full bg-line-strong",
     variants: {
       size: {
-        sm: "h-4 w-7",
-        md: "h-5 w-9",
-        lg: "h-6 w-11",
+        sm: "",
+        md: "",
+        lg: "",
       },
     },
     defaults: { size: "md" },

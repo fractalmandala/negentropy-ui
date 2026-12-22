@@ -14,7 +14,7 @@
 
 <ScrollAreaThumbPrimitive
   class={cn(
-    "relative shrink-0 rounded-full bg-line transition-colors group-data-[scrolling]/scrollbar:bg-line-strong group-data-[hovering]/scrollbar:bg-line-strong data-[dragging]:bg-muted",
+    "relative shrink-0 radius-full bg-line",
     className,
   )}
   {...rest}

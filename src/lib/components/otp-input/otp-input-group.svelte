@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"div", OTPInputState> = $props()
 </script>
 
-<OTPInputGroupPrimitive class={cn("flex", className)} {...rest} />
+<OTPInputGroupPrimitive class={cn("row", className)} {...rest} />

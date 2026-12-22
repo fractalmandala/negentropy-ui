@@ -14,6 +14,6 @@
 </script>
 
 <NavigationMenuLinkIconPrimitive
-  class={cn("inline-flex shrink-0 text-muted [&_svg]:size-4", className)}
+  class={cn("inline-flex shrink-0 text-muted icon", className)}
   {...rest}
 />

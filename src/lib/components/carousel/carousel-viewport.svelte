@@ -11,7 +11,7 @@
 
 <CarouselViewportPrimitive
   class={cn(
-    "min-w-0 rounded-lg [scrollbar-width:none] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[dragging]:cursor-grabbing data-[orientation=vertical]:h-48",
+    "min0 radius-bs",
     className,
   )}
   {...rest}

@@ -8,7 +8,7 @@
 
 <SelectSelectAllPrimitive
   class={cn(
-    "relative flex cursor-default items-center gap-2 rounded-sm py-1.5 pe-8 ps-2 text-sm font-medium text-fg outline-none select-none data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[highlighted]:bg-elevated [&_svg]:absolute [&_svg]:end-2 [&_svg]:size-3.5",
+    "relative row cursor-default ycenter gap-sm radius-sm py-xs pr-xl pl-sm text-sm weight-500 text-primary select-none icon icon-sm",
     className,
   )}
   {...rest}

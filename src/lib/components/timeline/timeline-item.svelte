@@ -15,8 +15,7 @@
 
 <TimelineItemPrimitive
   class={cn(
-    "group/item relative grid grid-cols-[1.25rem_1fr] items-start gap-x-3 rounded-md pb-6 outline-offset-2 last:pb-0 data-[last]:pb-0 focus-visible:outline-2 focus-visible:outline-ring",
-    "data-[orientation=horizontal]:w-32 data-[orientation=horizontal]:grid-cols-1 data-[orientation=horizontal]:gap-x-0 data-[orientation=horizontal]:gap-y-2 data-[orientation=horizontal]:pb-0 data-[orientation=horizontal]:pe-4",
+    "relative grid ytop cgap-md radius-md pb-lg",
     className,
   )}
   {...rest}

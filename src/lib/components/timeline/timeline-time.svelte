@@ -14,7 +14,7 @@
 
 <TimelineTimePrimitive
   class={cn(
-    "col-start-2 text-xs text-muted tabular-nums data-[orientation=horizontal]:col-start-1",
+    "text-xs text-muted tabular-nums",
     className,
   )}
   {...rest}

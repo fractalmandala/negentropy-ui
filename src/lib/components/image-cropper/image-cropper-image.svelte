@@ -12,4 +12,4 @@
   }: PartProps<"img", ImageCropperState> = $props()
 </script>
 
-<ImageCropperImagePrimitive class={cn("block h-full w-full object-contain", className)} {...rest} />
+<ImageCropperImagePrimitive class={cn("hfull wfull fit-contain", className)} {...rest} />

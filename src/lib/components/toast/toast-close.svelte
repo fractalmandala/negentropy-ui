@@ -15,7 +15,7 @@
 
 <ToastClosePrimitive
   class={cn(
-    "inline-flex size-7 shrink-0 items-center justify-center rounded-md text-muted transition-colors hover:bg-elevated hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[pending]:cursor-wait [&_svg]:size-4",
+    "inline-flex h-lg square shrink-0 ycenter xcenter radius-md text-muted hover-bg-panel hover-text-primary icon",
     className,
   )}
   {...rest}

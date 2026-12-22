@@ -7,6 +7,6 @@
 </script>
 
 <PaginationPreviousPrimitive
-  class={cn("inline-flex h-9 min-w-9 items-center justify-center gap-1 rounded-md px-2 text-sm font-medium text-muted transition-colors hover:bg-elevated hover:text-fg data-[disabled]:pointer-events-none data-[disabled]:opacity-50 [&_svg]:size-4 [&_svg]:shrink-0", className)}
+  class={cn("inline-flex h-lg ycenter xcenter gap-xs radius-md px-sm text-sm weight-500 text-muted hover-bg-panel hover-text-primary icon", className)}
   {...rest}
 />

@@ -12,4 +12,4 @@
   }: PartProps<"div", TriggerMenuStatusState> = $props()
 </script>
 
-<TriggerMenuStatusPrimitive class={cn("text-sm text-muted", className)} {...rest} />
+<TriggerMenuStatusPrimitive class={cn("text-md text-muted", className)} {...rest} />

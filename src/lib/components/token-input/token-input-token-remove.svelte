@@ -8,7 +8,7 @@
 
 <TokenInputTokenRemovePrimitive
   class={cn(
-    "inline-grid size-4 shrink-0 cursor-default place-items-center rounded-xs text-muted transition-colors hover:bg-surface hover:text-fg data-[disabled]:hidden data-[readonly]:hidden [&_svg]:size-3",
+    "inline-grid h-xs square shrink-0 cursor-default center radius-xs text-muted hover-text-primary icon-sm",
     className,
   )}
   {...rest}

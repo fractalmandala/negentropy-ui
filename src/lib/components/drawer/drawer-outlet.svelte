@@ -13,4 +13,4 @@
   }: PartProps<"div", DrawerOutletState> & DrawerOutletProps = $props()
 </script>
 
-<DrawerOutletPrimitive class={cn("block origin-top", className)} {...rest} />
+<DrawerOutletPrimitive class={cn("block", className)} {...rest} />

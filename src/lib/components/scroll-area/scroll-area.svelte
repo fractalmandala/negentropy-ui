@@ -14,6 +14,6 @@
 </script>
 
 <ScrollAreaPrimitive
-  class={cn("h-64 w-full overflow-hidden rounded-lg border border-line bg-surface", className)}
+  class={cn("wfull overflow-hidden radius-bs border bg-surface", className)}
   {...rest}
 />

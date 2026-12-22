@@ -7,6 +7,6 @@
 </script>
 
 <ComboboxLabelPrimitive
-  class={cn("text-sm font-medium text-fg data-[disabled]:opacity-50", className)}
+  class={cn("text-md weight-500 text-primary", className)}
   {...rest}
 />

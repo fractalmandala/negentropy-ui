@@ -15,7 +15,7 @@
 
 <CheckboxIndicatorPrimitive
   class={cn(
-    "grid place-items-center transition-[opacity,scale] duration-150 data-[starting-style]:scale-50 data-[starting-style]:opacity-0 data-[ending-style]:scale-50 data-[ending-style]:opacity-0",
+    "grid center",
     className,
   )}
   {...rest}

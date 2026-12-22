@@ -11,7 +11,7 @@
 
 <AutocompleteInputPrimitive
   class={cn(
-    "h-9 w-full min-w-0 flex-1 rounded-md border border-line bg-surface px-3 text-sm text-fg transition-colors placeholder:text-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring data-[disabled]:pointer-events-none data-[disabled]:opacity-50 data-[readonly]:bg-elevated [&::-webkit-search-cancel-button]:appearance-none",
+    "h-lg wfull min0 grow radius-md border bg-surface px-md text-md text-primary placeholder-muted",
     className,
   )}
   {...rest}

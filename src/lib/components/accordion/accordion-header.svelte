@@ -13,4 +13,4 @@
   }: PartProps<"h3", AccordionHeaderState> & AccordionHeaderProps = $props()
 </script>
 
-<AccordionHeaderPrimitive class={cn("m-0 flex text-base font-normal", className)} {...rest} />
+<AccordionHeaderPrimitive class={cn("row text-bs weight-400", className)} {...rest} />

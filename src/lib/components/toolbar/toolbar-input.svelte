@@ -15,7 +15,7 @@
 
 <ToolbarInputPrimitive
   class={cn(
-    "h-8 w-36 shrink-0 rounded-md border border-line bg-bg px-2.5 text-sm text-fg transition-colors placeholder:text-faint hover:border-line-strong focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ring data-[disabled]:pointer-events-none data-[disabled]:opacity-60",
+    "h-lg shrink-0 radius-md border bg px-sm text-md text-primary placeholder-faint hover-border-strong",
     className,
   )}
   {...rest}

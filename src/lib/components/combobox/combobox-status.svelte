@@ -7,6 +7,6 @@
 </script>
 
 <ComboboxStatusPrimitive
-  class={cn("shrink-0 border-t border-line px-2 pt-1.5 pb-0.5 text-xs text-muted empty:hidden", className)}
+  class={cn("shrink-0 bt px-sm pt-xs pb-xs text-sm text-muted", className)}
   {...rest}
 />

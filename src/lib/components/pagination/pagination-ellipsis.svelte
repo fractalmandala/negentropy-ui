@@ -7,6 +7,6 @@
 </script>
 
 <PaginationEllipsisPrimitive
-  class={cn("inline-flex h-9 min-w-9 items-center justify-center text-muted [&_svg]:size-4", className)}
+  class={cn("inline-flex h-lg ycenter xcenter text-muted icon", className)}
   {...rest}
 />

@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"h2"> = $props()
 </script>
 
-<DialogTitlePrimitive class={cn("text-lg font-semibold tracking-tight text-fg", className)} {...rest} />
+<DialogTitlePrimitive class={cn("text-lg weight-600 ls-tight-bs text-primary", className)} {...rest} />

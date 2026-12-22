@@ -39,8 +39,7 @@
   {paths}
   {checkable}
   class={cn(
-    "flex w-80 max-w-full flex-col gap-px rounded-lg border border-line bg-surface p-1.5 text-sm text-fg",
-    "data-[disabled]:opacity-60",
+    "box radius-bs border bg-surface pad-xs text-md text-primary",
     className,
   )}
   {...rest}

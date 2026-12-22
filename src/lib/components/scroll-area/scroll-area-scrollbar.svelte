@@ -15,9 +15,7 @@
 
 <ScrollAreaScrollbarPrimitive
   class={cn(
-    "group/scrollbar flex p-0.5 opacity-0 transition-opacity duration-200 data-[visible]:opacity-100",
-    "data-[orientation=vertical]:my-1 data-[orientation=vertical]:w-2.5 data-[orientation=vertical]:flex-col",
-    "data-[orientation=horizontal]:mx-1 data-[orientation=horizontal]:h-2.5",
+    "row pad-xs opacity-0",
     className,
   )}
   {...rest}

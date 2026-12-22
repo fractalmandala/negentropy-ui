@@ -14,6 +14,6 @@
 </script>
 
 <TabsPanelPrimitive
-  class={cn("text-sm text-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring", className)}
+  class={cn("text-md text-muted", className)}
   {...rest}
 />

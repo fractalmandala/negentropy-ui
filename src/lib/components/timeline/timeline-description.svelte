@@ -14,7 +14,7 @@
 
 <TimelineDescriptionPrimitive
   class={cn(
-    "col-start-2 mt-1 text-sm text-muted data-[orientation=horizontal]:col-start-1",
+    "mt-xs text-sm text-muted",
     className,
   )}
   {...rest}

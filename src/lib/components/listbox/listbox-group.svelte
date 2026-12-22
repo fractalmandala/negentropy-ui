@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"div"> = $props()
 </script>
 
-<ListboxGroupPrimitive class={cn("flex flex-col gap-px", className)} {...rest} />
+<ListboxGroupPrimitive class={cn("box", className)} {...rest} />

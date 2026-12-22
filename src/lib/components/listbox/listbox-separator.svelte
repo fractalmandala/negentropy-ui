@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"div"> = $props()
 </script>
 
-<ListboxSeparatorPrimitive class={cn("-mx-1 my-1 h-px bg-line", className)} {...rest} />
+<ListboxSeparatorPrimitive class={cn("my-xs h-px bg-line", className)} {...rest} />

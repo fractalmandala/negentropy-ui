@@ -9,12 +9,12 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "inline-flex w-auto items-center rounded-md border border-line bg-surface tabular-nums text-fg shadow-sm transition-colors focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-ring data-[invalid]:border-danger data-[readonly]:bg-elevated data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50",
+    base: "inline-flex w-auto ycenter radius-md border bg-surface tabular-nums text-primary shad-sm",
     variants: {
       size: {
-        sm: "h-8 px-2 text-xs",
-        md: "h-9 px-2.5 text-sm",
-        lg: "h-11 px-3 text-base",
+        sm: "h-lg px-sm text-sm",
+        md: "h-lg px-sm text-md",
+        lg: "h-xl px-md text-bs",
       },
     },
     defaults: { size: "md" },

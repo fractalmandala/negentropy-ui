@@ -3,7 +3,7 @@
  * map of variant groups, then call it with the chosen options to get classes.
  *
  *   const button = defineVariants({
- *     base: "inline-flex items-center justify-center",
+ *     base: "inline-flex ycenter xcenter",
  *     variants: { tone: { solid: "...", outline: "..." }, size: { sm: "...", md: "..." } },
  *     defaults: { tone: "solid", size: "md" },
  *   })

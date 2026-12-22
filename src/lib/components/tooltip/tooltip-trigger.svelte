@@ -9,18 +9,18 @@
   import { defineVariants } from "#lib/utils/variants"
 
   const styles = defineVariants({
-    base: "inline-flex shrink-0 items-center justify-center gap-2 rounded-md font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:pointer-events-none disabled:opacity-50 [&_svg]:size-4 [&_svg]:shrink-0",
+    base: "inline-flex shrink-0 ycenter xcenter gap-sm radius-md weight-500 nowrap icon",
     variants: {
       tone: {
-        solid: "bg-accent text-accent-fg hover:bg-accent-hover",
-        outline: "border border-line-strong bg-transparent text-fg hover:bg-elevated",
-        ghost: "bg-transparent text-fg hover:bg-elevated",
+        solid: "themed hover-bg-theme",
+        outline: "border border-strong text-primary",
+        ghost: "text-primary hover-bg-panel",
       },
       size: {
-        sm: "h-8 px-3 text-[13px]",
-        md: "h-9 px-4 text-sm",
-        lg: "h-11 px-6 text-base",
-        icon: "h-9 w-9",
+        sm: "h-lg px-md text-md",
+        md: "h-lg px-bs text-md",
+        lg: "h-xl px-lg text-bs",
+        icon: "h-lg w-9",
       },
     },
     defaults: { tone: "outline", size: "md" },

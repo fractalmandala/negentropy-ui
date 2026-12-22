@@ -13,4 +13,4 @@
   }: PartProps<"span", TabsTabIconState> & TabsTabIconProps = $props()
 </script>
 
-<TabsTabIconPrimitive class={cn("inline-flex shrink-0 [&_svg]:size-4", className)} {...rest} />
+<TabsTabIconPrimitive class={cn("inline-flex shrink-0 icon", className)} {...rest} />

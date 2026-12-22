@@ -14,8 +14,7 @@
 
 <PasswordInputControlPrimitive
   class={cn(
-    "h-full min-w-0 flex-1 bg-transparent text-sm text-fg outline-none disabled:cursor-not-allowed data-[readonly]:cursor-default data-[visible]:slashed-zero",
-    "group-data-[size=sm]/password:text-[13px] group-data-[size=lg]/password:text-base",
+    "hfull min0 grow text-md text-primary",
     className,
   )}
   {...rest}

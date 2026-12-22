@@ -7,6 +7,6 @@
 </script>
 
 <SliderIndicatorPrimitive
-  class={cn("rounded-full bg-accent data-[disabled]:bg-line-strong", className)}
+  class={cn("themed radius-full", className)}
   {...rest}
 />

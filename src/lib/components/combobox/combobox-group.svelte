@@ -6,4 +6,4 @@
   let { class: className, ...rest }: PartProps<"div"> = $props()
 </script>
 
-<ComboboxGroupPrimitive class={cn("flex flex-col", className)} {...rest} />
+<ComboboxGroupPrimitive class={cn("box", className)} {...rest} />
