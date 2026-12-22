@@ -88,9 +88,10 @@ pkg.exports = {
   ),
   "./theme.css": "./dist/theme.css",
   "./fractalstyler.css": "./dist/fractalstyler.css",
+  "./utilities.css": "./dist/utilities.css",
   "./package.json": "./package.json",
 }
 writeFileSync(pkgPath, JSON.stringify(pkg, null, 2) + "\n")
 console.log(
-  `exports: root barrel (${exported} names) + ${registry.components.length} subpaths + theme.css + fractalstyler.css`,
+  `exports: root barrel (${exported} names) + ${registry.components.length} subpaths + theme.css + fractalstyler.css + utilities.css`,
 )

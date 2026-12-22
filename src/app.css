@@ -2,6 +2,7 @@
 @import "@fractaldesign/fractalstyler/styles";
 @import "./lib/theme.css";
 @import "./lib/fractalstyler.css";
+@import "./lib/utilities.css";
 
 html {
   scroll-behavior: smooth;

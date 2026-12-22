@@ -42,7 +42,7 @@
     </button>
   </div>
   {#if showCode}
-    <div class="x" transition:slide>
+    <div transition:slide>
       <CodeBlock code={shown} lang="svelte" />
     </div>
   {/if}
